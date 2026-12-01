@@ -1,0 +1,697 @@
+ 
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Reka AI &#8212; ModelAtlas</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="../../../../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=873836d9" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/style.css?v=d6ed2d86" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/plot_directive.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/custom.css?v=67d5fe8a" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/ad_style.css?v=34d129f9" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/navbar-scroll.css?v=4d5946c0" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/sidebar_design.css?v=d6312e27" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="../../../../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="../../../../_static/documentation_options.js?v=f9c1cefe"></script>
+    <script src="../../../../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../../../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../../_static/copybutton.js?v=f281be69"></script>
+    <script src="../../../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../../../../_static/design-tabs.js?v=f930bc37"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'docs/structure/LLM/Reka-AI/index';</script>
+    <script src="../../../../_static/js/custom.js?v=6f0278c6"></script>
+    <script src="../../../../_static/js/navbar-scroll.js?v=cb524ae2"></script>
+    <link rel="icon" href="../../../../_static/sherullah.png"/>
+    <link rel="index" title="Index" href="../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../search.html" />
+    <link rel="next" title="Salesforce" href="../Salesforce/index.html" />
+    <link rel="prev" title="Pleias" href="../Pleias/index.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+<!-- Google Tag Manager (noscript) -->
+<noscript
+  ><iframe
+    src="https://www.googletagmanager.com/ns.html?id=GTM-P4GQM59"
+    height="0"
+    width="0"
+    style="display: none; visibility: hidden"
+  ></iframe
+></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<nav class="dask-nav container-fluid">
+  <ul>
+    <li class="logo">
+      <a href="https://docs.dask.org/">
+        <img
+          class="caption"
+          src="../../../../_static/images/dask-horizontal-white.svg"
+        />
+      </a>
+    </li>
+
+    <li>
+      <a href="https://docs.dask.org/">Dask</a>
+    </li>
+
+    <li>
+      <a href="https://distributed.dask.org/">Distributed</a>
+    </li>
+
+    <li>
+      <a href="https://ml.dask.org/">Dask ML</a>
+    </li>
+
+    <li>
+      <a href="https://examples.dask.org/">Examples</a>
+    </li>
+
+    <li>
+      <a href="https://docs.dask.org/en/latest/ecosystem.html">Ecosystem</a>
+    </li>
+
+    <li>
+      <a href="https://docs.dask.org/en/latest/support.html">Community</a>
+    </li>
+  </ul>
+</nav>
+
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="../../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+<nav class="dask-nav container-fluid navbar-scroll-wrap">
+
+  <!-- Left arrow -->
+  <button class="scroll-btn scroll-left" id="navLeft" aria-label="Scroll left">
+    &#10094;
+  </button>
+
+  <ul class="nav-scroll" id="nav-scroll">
+
+    <!-- Home = external site
+    <li>
+      <a href="" target="_blank" rel="noopener" class="nav-icon">
+        <img src="../../../../_static/images/logo/home48.png" alt="Home" />
+      </a>
+    </li>
+ -->
+    <!-- pathto inside repository project-->
+    <li class="">
+      <a href="../../../../index.html">ModelAtlas</a>
+    </li>
+  </ul>
+
+
+  <!-- Right arrow -->
+  <button class="scroll-btn scroll-right" id="navRight" aria-label="Scroll right">
+    &#10095;
+  </button>
+</nav>
+
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+
+<a class="navbar-brand logo" href="_static/images/dask-horizontal-white.svg">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">ModelAtlas</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Model Directory</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../index.html">Model Directory</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 has-children"><a class="reference internal" href="../01_AI/index.html">01.AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../AI21Labs/index.html">AI21 Labs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../AlephAlpha/index.html">Aleph Alpha</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Alibaba/index.html">Alibaba</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Allen-Institute-AI/index.html">Allen Institute for AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Apple/index.html">Apple</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../ArceeAI/index.html">Arcee AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Baidu/index.html">Baidu</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../BFL/index.html">Black Forest Labs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../ByteDance/index.html">ByteDance</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../CohereLabs/index.html">Cohere / Cohere Labs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Databricks/index.html">Databricks</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../DeepSeek/index.html">DeepSeek</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../EleutherAI/index.html">EleutherAI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../FishAudio/index.html">Fish Audio</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Genmo/index.html">Genmo</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../google/index.html">Google</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../HuggingFace/index.html">Hugging Face / BigScience</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../IBM/index.html">IBM</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Krutrim/index.html">Krutrim (Ola)</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Kyutai/index.html">Kyutai</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../LG-AI/index.html">LG AI Research</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Lightricks/index.html">Lightricks</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Liquid-AI/index.html">Liquid AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Meta/index.html">Meta</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Microsoft/index.html">Microsoft</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2"><a class="reference internal" href="../MiniMax/index.html">MiniMax</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Mistral-AI/index.html">Mistral AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Moonshot-AI/index.html">Moonshot AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Naver/index.html">Naver</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Nous-Research/index.html">Nous Research</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Nvidia/index.html">NVIDIA</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenAI/index.html">OpenAI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Pleias/index.html">Pleias</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">Reka AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Salesforce/index.html">Salesforce</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Sarvam-AI/index.html">Sarvam AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../ServiceNow-BigCode/index.html">ServiceNow / BigCode</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../StabilityAI/index.html">Stability AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../StepFun/index.html">StepFun</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Suno/index.html">Suno</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Technology-Innovation-Institute/index.html">Technology Innovation Institute</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Tencent/index.html">Tencent</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Thinking-Machines-Lab/index.html">Thinking Machines Lab</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Together-AI/index.html">Together AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Upstage/index.html">Upstage</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../xAI/index.html">xAI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../ZhipuAI/index.html">Zhipu AI (Z.ai)</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Local AI Ecosystem</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../explanation/backend-engines/index.html">Backend Engines</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/backend-engines/ollama.html">Ollama</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/backend-engines/vllm.html">vLLM</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/backend-engines/lm-studio.html">LM Studio</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../explanation/graphical-frontends/index.html">Graphical Frontends</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/graphical-frontends/webui.html">Open WebUI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/graphical-frontends/librechat.html">LibreChat</a></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Reka AI</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#overview">Overview</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#reka-flash-3-3-1-open-weight-reasoning-models">1. Reka Flash 3 &amp; 3.1 Open-Weight Reasoning Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#reka-edge-multimodal-vision-language-models">2. Reka Edge Multimodal Vision-Language Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#reka-inverse-dynamics-models-for-physical-ai-world-models">3. Reka Inverse Dynamics Models for Physical AI &amp; World Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#open-source-quantization-inference-evaluation-tooling">4. Open-Source Quantization, Inference &amp; Evaluation Tooling</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="reka-ai">
+<h1>Reka AI<a class="headerlink" href="#reka-ai" title="Link to this heading">#</a></h1>
+<p>Open-weight models and tooling from Reka AI, listed newest first. Closed API-only models such as <code class="docutils literal notranslate"><span class="pre">Reka</span> <span class="pre">Core</span></code>, <code class="docutils literal notranslate"><span class="pre">Reka</span> <span class="pre">Flash</span></code> v1 / v2, <code class="docutils literal notranslate"><span class="pre">Reka</span> <span class="pre">Spark</span></code>, <code class="docutils literal notranslate"><span class="pre">Reka</span> <span class="pre">Rho-1</span></code>, and the <code class="docutils literal notranslate"><span class="pre">Reka</span> <span class="pre">EdgeQ</span></code> on-device proprietary runtime are excluded.</p>
+<ul class="simple">
+<li><p>Hugging Face organization: <a class="reference external" href="https://huggingface.co/RekaAI">https://huggingface.co/RekaAI</a></p></li>
+<li><p>GitHub organization: <a class="github reference external" href="https://github.com/reka-ai">reka-ai</a></p></li>
+</ul>
+<section id="overview">
+<h2>Overview<a class="headerlink" href="#overview" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<colgroup>
+<col style="width: 5.0%" />
+<col style="width: 30.0%" />
+<col style="width: 25.0%" />
+<col style="width: 40.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>#</p></th>
+<th class="head"><p>Series</p></th>
+<th class="head"><p>Released</p></th>
+<th class="head"><p>Focus</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1</p></td>
+<td><p>Reka Flash 3 &amp; 3.1</p></td>
+<td><p>Mar - Jul 2025</p></td>
+<td><p>21B open-weight reasoning models</p></td>
+</tr>
+<tr class="row-odd"><td><p>2</p></td>
+<td><p>Reka Edge</p></td>
+<td><p>March 2026</p></td>
+<td><p>Compact 7B vision-language model</p></td>
+</tr>
+<tr class="row-even"><td><p>3</p></td>
+<td><p>Inverse Dynamics Models</p></td>
+<td><p>October 2026</p></td>
+<td><p>Camera-motion prediction for world models</p></td>
+</tr>
+<tr class="row-odd"><td><p>4</p></td>
+<td><p>Tooling &amp; Evaluation</p></td>
+<td><p>Various</p></td>
+<td><p>Quantization, serving, and benchmarks</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="reka-flash-3-3-1-open-weight-reasoning-models">
+<h2>1. Reka Flash 3 &amp; 3.1 Open-Weight Reasoning Models<a class="headerlink" href="#reka-flash-3-3-1-open-weight-reasoning-models" title="Link to this heading">#</a></h2>
+<p><strong>Released:</strong> March - July 2025 | <strong>License:</strong> Apache 2.0</p>
+<p>Open-weight <code class="docutils literal notranslate"><span class="pre">21B</span></code> text reasoning models with Llama-compatible weights, for general reasoning, coding, and configurable test-time compute (budget forcing via <code class="docutils literal notranslate"><span class="pre">&lt;reasoning&gt;</span></code> tags).</p>
+<ul class="simple">
+<li><p><strong>Reka Flash 3.1</strong> (July 10, 2025): Reinforcement-learning-enhanced update of Reka Flash 3 with improved coding (+10 points on LiveCodeBench v5), STEM, and instruction following. Intended as a base model for agentic fine-tuning. A multimodal version powers Reka Research and Reka Vision.
+<a class="reference external" href="https://huggingface.co/RekaAI/reka-flash-3.1">Hugging Face</a> |
+<a class="reference external" href="https://reka.ai/news/reka-flash-3-1-and-reka-quant">Release post</a></p></li>
+<li><p><strong>Reka Flash 3.1 RekaQuant</strong> (July 9, 2025): <code class="docutils literal notranslate"><span class="pre">3.5-bit</span></code> (<code class="docutils literal notranslate"><span class="pre">Q3_K_S</span></code>, <code class="docutils literal notranslate"><span class="pre">GGUF</span></code>) quantized checkpoint compressed with RekaQuant calibrated error reduction and online self-distillation for local deployment.
+<a class="reference external" href="https://huggingface.co/RekaAI/reka-flash-3.1-rekaquant-q3_k_s">Hugging Face</a></p></li>
+<li><p><strong>Reka Flash 3</strong> (March 2025): Foundational <code class="docutils literal notranslate"><span class="pre">21B</span></code> reasoning checkpoint with test-time budget forcing and a <code class="docutils literal notranslate"><span class="pre">64K</span></code> context.
+<a class="reference external" href="https://huggingface.co/RekaAI/reka-flash-3">Hugging Face</a></p></li>
+</ul>
+</section>
+<section id="reka-edge-multimodal-vision-language-models">
+<h2>2. Reka Edge Multimodal Vision-Language Models<a class="headerlink" href="#reka-edge-multimodal-vision-language-models" title="Link to this heading">#</a></h2>
+<p><strong>Released:</strong> 2026 | <strong>License:</strong> Reka Edge Business Source License (free commercial use under $1M ARR, converting to Apache 2.0)</p>
+<p>Open-weight compact multimodal vision-language model pairing a <code class="docutils literal notranslate"><span class="pre">657M</span></code> ConvNeXt V2 visual encoder with a <code class="docutils literal notranslate"><span class="pre">6.4B</span></code> language transformer (<code class="docutils literal notranslate"><span class="pre">7.1B</span></code> total, <code class="docutils literal notranslate"><span class="pre">16K</span></code> context) for image understanding, video analysis, object grounding, and agentic tool use.</p>
+<ul class="simple">
+<li><p><strong>Reka Edge</strong> (<code class="docutils literal notranslate"><span class="pre">reka-edge-2603</span></code>, March 2026): <code class="docutils literal notranslate"><span class="pre">7B</span></code> model accepting image or video plus text and generating text, optimized for token efficiency, video QA, and RefCOCO grounding. Runs through Hugging Face <code class="docutils literal notranslate"><span class="pre">Transformers</span></code>, <code class="docutils literal notranslate"><span class="pre">llama.cpp</span></code>, <code class="docutils literal notranslate"><span class="pre">Ollama</span></code>, and <code class="docutils literal notranslate"><span class="pre">vLLM</span></code>.
+<a class="reference external" href="https://huggingface.co/RekaAI/reka-edge-2603">Hugging Face</a></p></li>
+</ul>
+</section>
+<section id="reka-inverse-dynamics-models-for-physical-ai-world-models">
+<h2>3. Reka Inverse Dynamics Models for Physical AI &amp; World Models<a class="headerlink" href="#reka-inverse-dynamics-models-for-physical-ai-world-models" title="Link to this heading">#</a></h2>
+<p><strong>Released:</strong> October 2026 | <strong>License:</strong> Apache 2.0</p>
+<p>Open-source action and camera-motion prediction models trained on gameplay video renders to label camera trajectories (<code class="docutils literal notranslate"><span class="pre">W/A/S/D/Shift</span></code> keys, <code class="docutils literal notranslate"><span class="pre">yaw</span></code>, and <code class="docutils literal notranslate"><span class="pre">pitch</span></code>) for interactive world models.</p>
+<ul class="simple">
+<li><p><strong>Reka Inverse Dynamics Model - Flow</strong> (<code class="docutils literal notranslate"><span class="pre">flow/</span></code>): <code class="docutils literal notranslate"><span class="pre">1.80M</span></code>-parameter <code class="docutils literal notranslate"><span class="pre">FlowTransformer</span></code> paired with frozen <code class="docutils literal notranslate"><span class="pre">RAFT-small</span></code> optical flow (<code class="docutils literal notranslate"><span class="pre">2.79M</span></code> total), predicting camera movement across 17-frame windows with strong generalization to real-world walking videos.
+<a class="reference external" href="https://huggingface.co/RekaAI">Hugging Face organization</a></p></li>
+<li><p><strong>Reka Inverse Dynamics Model - Pixel</strong> (<code class="docutils literal notranslate"><span class="pre">pixel/</span></code>): <code class="docutils literal notranslate"><span class="pre">9.84M</span></code>-parameter frame-level checkpoint predicting per-frame camera motion directly from raw video.
+<a class="reference external" href="https://huggingface.co/RekaAI">Hugging Face organization</a></p></li>
+</ul>
+</section>
+<section id="open-source-quantization-inference-evaluation-tooling">
+<h2>4. Open-Source Quantization, Inference &amp; Evaluation Tooling<a class="headerlink" href="#open-source-quantization-inference-evaluation-tooling" title="Link to this heading">#</a></h2>
+<p>Open-source libraries, quantization toolkits, and multimodal evaluation suites maintained on GitHub under <code class="docutils literal notranslate"><span class="pre">reka-ai</span></code>.</p>
+<ul class="simple">
+<li><p><strong>RekaQuant</strong>: Quantization library using calibrated error reduction and online self-distillation.
+<a class="reference external" href="https://github.com/reka-ai/rekaquant">GitHub</a></p></li>
+<li><p><strong>vLLM-Reka &amp; VibeEval</strong>: <code class="docutils literal notranslate"><span class="pre">vLLM</span></code> serving plugin for Reka architectures and the <code class="docutils literal notranslate"><span class="pre">VibeEval</span></code> multimodal evaluation framework.
+<a class="reference external" href="https://github.com/reka-ai/vllm-reka">vllm-reka</a> |
+<a class="reference external" href="https://github.com/reka-ai/reka-vibe-eval">reka-vibe-eval</a> |
+<a class="reference external" href="https://huggingface.co/datasets/RekaAI/VibeEval">VibeEval dataset</a></p></li>
+</ul>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../Pleias/index.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Pleias</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="../Salesforce/index.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Salesforce</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#overview">Overview</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#reka-flash-3-3-1-open-weight-reasoning-models">1. Reka Flash 3 &amp; 3.1 Open-Weight Reasoning Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#reka-edge-multimodal-vision-language-models">2. Reka Edge Multimodal Vision-Language Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#reka-inverse-dynamics-models-for-physical-ai-world-models">3. Reka Inverse Dynamics Models for Physical AI &amp; World Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#open-source-quantization-inference-evaluation-tooling">4. Open-Source Quantization, Inference &amp; Evaluation Tooling</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Sherullah Mohtat
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2024 Sherullah Mohtat.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="../../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+<!-- Google Tag Manager -->
+<script>
+  (function (w, d, s, l, i) {
+    w[l] = w[l] || [];
+    w[l].push({
+      "gtm.start": new Date().getTime(),
+      event: "gtm.js",
+    });
+    var f = d.getElementsByTagName(s)[0],
+      j = d.createElement(s),
+      dl = l != "dataLayer" ? "&l=" + l : "";
+    j.async = true;
+    j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+    f.parentNode.insertBefore(j, f);
+  })(
+    window,
+    document,
+    "script",
+    "dataLayer",
+    "GTM-P4GQM59"
+  );
+</script>
+<!-- End Google Tag Manager -->
+
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

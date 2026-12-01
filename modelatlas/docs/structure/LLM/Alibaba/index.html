@@ -1,0 +1,761 @@
+ 
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Alibaba &#8212; ModelAtlas</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="../../../../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=873836d9" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/style.css?v=d6ed2d86" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/plot_directive.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/custom.css?v=67d5fe8a" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/ad_style.css?v=34d129f9" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/navbar-scroll.css?v=4d5946c0" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/sidebar_design.css?v=d6312e27" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="../../../../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="../../../../_static/documentation_options.js?v=f9c1cefe"></script>
+    <script src="../../../../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../../../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../../_static/copybutton.js?v=f281be69"></script>
+    <script src="../../../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../../../../_static/design-tabs.js?v=f930bc37"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'docs/structure/LLM/Alibaba/index';</script>
+    <script src="../../../../_static/js/custom.js?v=6f0278c6"></script>
+    <script src="../../../../_static/js/navbar-scroll.js?v=cb524ae2"></script>
+    <link rel="icon" href="../../../../_static/sherullah.png"/>
+    <link rel="index" title="Index" href="../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../search.html" />
+    <link rel="next" title="Allen Institute for AI" href="../Allen-Institute-AI/index.html" />
+    <link rel="prev" title="Aleph Alpha" href="../AlephAlpha/index.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+<!-- Google Tag Manager (noscript) -->
+<noscript
+  ><iframe
+    src="https://www.googletagmanager.com/ns.html?id=GTM-P4GQM59"
+    height="0"
+    width="0"
+    style="display: none; visibility: hidden"
+  ></iframe
+></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<nav class="dask-nav container-fluid">
+  <ul>
+    <li class="logo">
+      <a href="https://docs.dask.org/">
+        <img
+          class="caption"
+          src="../../../../_static/images/dask-horizontal-white.svg"
+        />
+      </a>
+    </li>
+
+    <li>
+      <a href="https://docs.dask.org/">Dask</a>
+    </li>
+
+    <li>
+      <a href="https://distributed.dask.org/">Distributed</a>
+    </li>
+
+    <li>
+      <a href="https://ml.dask.org/">Dask ML</a>
+    </li>
+
+    <li>
+      <a href="https://examples.dask.org/">Examples</a>
+    </li>
+
+    <li>
+      <a href="https://docs.dask.org/en/latest/ecosystem.html">Ecosystem</a>
+    </li>
+
+    <li>
+      <a href="https://docs.dask.org/en/latest/support.html">Community</a>
+    </li>
+  </ul>
+</nav>
+
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="../../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+<nav class="dask-nav container-fluid navbar-scroll-wrap">
+
+  <!-- Left arrow -->
+  <button class="scroll-btn scroll-left" id="navLeft" aria-label="Scroll left">
+    &#10094;
+  </button>
+
+  <ul class="nav-scroll" id="nav-scroll">
+
+    <!-- Home = external site
+    <li>
+      <a href="" target="_blank" rel="noopener" class="nav-icon">
+        <img src="../../../../_static/images/logo/home48.png" alt="Home" />
+      </a>
+    </li>
+ -->
+    <!-- pathto inside repository project-->
+    <li class="">
+      <a href="../../../../index.html">ModelAtlas</a>
+    </li>
+  </ul>
+
+
+  <!-- Right arrow -->
+  <button class="scroll-btn scroll-right" id="navRight" aria-label="Scroll right">
+    &#10095;
+  </button>
+</nav>
+
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+
+<a class="navbar-brand logo" href="_static/images/dask-horizontal-white.svg">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">ModelAtlas</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Model Directory</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../index.html">Model Directory</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 has-children"><a class="reference internal" href="../01_AI/index.html">01.AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../AI21Labs/index.html">AI21 Labs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../AlephAlpha/index.html">Aleph Alpha</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 current active has-children"><a class="current reference internal" href="#">Alibaba</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Allen-Institute-AI/index.html">Allen Institute for AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Apple/index.html">Apple</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../ArceeAI/index.html">Arcee AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Baidu/index.html">Baidu</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../BFL/index.html">Black Forest Labs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../ByteDance/index.html">ByteDance</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../CohereLabs/index.html">Cohere / Cohere Labs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Databricks/index.html">Databricks</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../DeepSeek/index.html">DeepSeek</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../EleutherAI/index.html">EleutherAI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../FishAudio/index.html">Fish Audio</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Genmo/index.html">Genmo</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../google/index.html">Google</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../HuggingFace/index.html">Hugging Face / BigScience</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../IBM/index.html">IBM</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Krutrim/index.html">Krutrim (Ola)</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Kyutai/index.html">Kyutai</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../LG-AI/index.html">LG AI Research</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Lightricks/index.html">Lightricks</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Liquid-AI/index.html">Liquid AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Meta/index.html">Meta</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Microsoft/index.html">Microsoft</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2"><a class="reference internal" href="../MiniMax/index.html">MiniMax</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Mistral-AI/index.html">Mistral AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Moonshot-AI/index.html">Moonshot AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Naver/index.html">Naver</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Nous-Research/index.html">Nous Research</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Nvidia/index.html">NVIDIA</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenAI/index.html">OpenAI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Pleias/index.html">Pleias</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Reka-AI/index.html">Reka AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Salesforce/index.html">Salesforce</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Sarvam-AI/index.html">Sarvam AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../ServiceNow-BigCode/index.html">ServiceNow / BigCode</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../StabilityAI/index.html">Stability AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../StepFun/index.html">StepFun</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Suno/index.html">Suno</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Technology-Innovation-Institute/index.html">Technology Innovation Institute</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Tencent/index.html">Tencent</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Thinking-Machines-Lab/index.html">Thinking Machines Lab</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Together-AI/index.html">Together AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Upstage/index.html">Upstage</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../xAI/index.html">xAI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../ZhipuAI/index.html">Zhipu AI (Z.ai)</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Local AI Ecosystem</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../explanation/backend-engines/index.html">Backend Engines</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/backend-engines/ollama.html">Ollama</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/backend-engines/vllm.html">vLLM</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/backend-engines/lm-studio.html">LM Studio</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../explanation/graphical-frontends/index.html">Graphical Frontends</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/graphical-frontends/webui.html">Open WebUI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/graphical-frontends/librechat.html">LibreChat</a></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Alibaba</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#overview">Overview</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#qwen-qwen1-5-series">1. Qwen &amp; Qwen1.5 Series</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#qwen2-qwen2-5-series">2. Qwen2 &amp; Qwen2.5 Series</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#qwen3-to-qwen3-8-open-releases">3. Qwen3 to Qwen3.8 Open Releases</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#multimodal-audio-omnimodal-image-models">4. Multimodal, Audio, Omnimodal &amp; Image Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#embeddings-speech-open-source-tooling">5. Embeddings, Speech &amp; Open-Source Tooling</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="alibaba">
+<h1>Alibaba<a class="headerlink" href="#alibaba" title="Link to this heading">#</a></h1>
+<p>Open-weight model families and tooling from Alibaba’s Qwen team and open AI ecosystem, listed chronologically.</p>
+<ul class="simple">
+<li><p>Hugging Face organization: <a class="reference external" href="https://huggingface.co/Qwen">https://huggingface.co/Qwen</a></p></li>
+<li><p>ModelScope organization: <a class="reference external" href="https://www.modelscope.cn/organization/Qwen">https://www.modelscope.cn/organization/Qwen</a></p></li>
+<li><p>GitHub organization: <a class="github reference external" href="https://github.com/QwenLM">QwenLM</a></p></li>
+</ul>
+<section id="overview">
+<h2>Overview<a class="headerlink" href="#overview" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<colgroup>
+<col style="width: 5.0%" />
+<col style="width: 30.0%" />
+<col style="width: 25.0%" />
+<col style="width: 40.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>#</p></th>
+<th class="head"><p>Series</p></th>
+<th class="head"><p>Released</p></th>
+<th class="head"><p>Focus</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1</p></td>
+<td><p>Qwen &amp; Qwen1.5</p></td>
+<td><p>Sep 2023 - Feb 2024</p></td>
+<td><p>Early foundation and chat models</p></td>
+</tr>
+<tr class="row-odd"><td><p>2</p></td>
+<td><p>Qwen2 &amp; Qwen2.5</p></td>
+<td><p>Jun 2024 - Mar 2025</p></td>
+<td><p>General, coding, math, and reasoning models</p></td>
+</tr>
+<tr class="row-even"><td><p>3</p></td>
+<td><p>Qwen3 to Qwen3.8</p></td>
+<td><p>Apr 2025 - Aug 2026</p></td>
+<td><p>Next-generation dense and MoE models</p></td>
+</tr>
+<tr class="row-odd"><td><p>4</p></td>
+<td><p>Multimodal, Audio &amp; Image</p></td>
+<td><p>2023 - Sep 2026</p></td>
+<td><p>Vision-language, audio, omnimodal, image generation</p></td>
+</tr>
+<tr class="row-even"><td><p>5</p></td>
+<td><p>Embeddings, Speech &amp; Tooling</p></td>
+<td><p>Various</p></td>
+<td><p>Retrieval models, speech frameworks, training tools</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="qwen-qwen1-5-series">
+<h2>1. Qwen &amp; Qwen1.5 Series<a class="headerlink" href="#qwen-qwen1-5-series" title="Link to this heading">#</a></h2>
+<p><strong>Released:</strong> September 2023 - February 2024</p>
+<p>Early foundation and chat releases establishing the Tongyi Qianwen lineup.</p>
+<ul class="simple">
+<li><p><strong>Qwen</strong> (September 2023): Base and chat checkpoints at <code class="docutils literal notranslate"><span class="pre">72B</span></code>, <code class="docutils literal notranslate"><span class="pre">14B</span></code>, <code class="docutils literal notranslate"><span class="pre">7B</span></code>, and <code class="docutils literal notranslate"><span class="pre">1.8B</span></code>. The <code class="docutils literal notranslate"><span class="pre">72B</span></code>, <code class="docutils literal notranslate"><span class="pre">14B</span></code>, and <code class="docutils literal notranslate"><span class="pre">7B</span></code> are under Tongyi Qianwen, and <code class="docutils literal notranslate"><span class="pre">1.8B</span></code> is under Tongyi Qianwen Research.
+<a class="reference external" href="https://github.com/QwenLM/Qwen">GitHub</a> |
+<a class="reference external" href="https://huggingface.co/Qwen/Qwen-72B">72B</a> |
+<a class="reference external" href="https://huggingface.co/Qwen/Qwen-14B">14B</a> |
+<a class="reference external" href="https://huggingface.co/Qwen/Qwen-7B">7B</a> |
+<a class="reference external" href="https://huggingface.co/Qwen/Qwen-1_8B">1.8B</a></p></li>
+<li><p><strong>Qwen1.5</strong> (February 2024): Dense and Mixture-of-Experts (MoE) sizes from <code class="docutils literal notranslate"><span class="pre">0.5B</span></code> to <code class="docutils literal notranslate"><span class="pre">110B</span></code> with a <code class="docutils literal notranslate"><span class="pre">32K</span></code> context window.
+<a class="reference external" href="https://github.com/QwenLM/Qwen1.5">GitHub</a> |
+<a class="reference external" href="https://huggingface.co/models?search=Qwen/Qwen1.5">Hugging Face</a></p></li>
+</ul>
+</section>
+<section id="qwen2-qwen2-5-series">
+<h2>2. Qwen2 &amp; Qwen2.5 Series<a class="headerlink" href="#qwen2-qwen2-5-series" title="Link to this heading">#</a></h2>
+<p><strong>Released:</strong> June 2024 - March 2025</p>
+<p>Broad open-weight releases across general text, math, coding, and reasoning.</p>
+<ul class="simple">
+<li><p><strong>Qwen2</strong> (June 2024): <code class="docutils literal notranslate"><span class="pre">0.5B</span></code>, <code class="docutils literal notranslate"><span class="pre">1.5B</span></code>, <code class="docutils literal notranslate"><span class="pre">7B</span></code>, <code class="docutils literal notranslate"><span class="pre">72B</span></code>, and MoE <code class="docutils literal notranslate"><span class="pre">57B-A14B</span></code>. Many are under Apache 2.0.
+<a class="reference external" href="https://github.com/QwenLM/Qwen2">GitHub</a> |
+<a class="reference external" href="https://huggingface.co/models?search=Qwen/Qwen2-">Hugging Face</a></p></li>
+<li><p><strong>Qwen2.5</strong> (September 2024): <code class="docutils literal notranslate"><span class="pre">0.5B</span></code>, <code class="docutils literal notranslate"><span class="pre">1.5B</span></code>, <code class="docutils literal notranslate"><span class="pre">3B</span></code>, <code class="docutils literal notranslate"><span class="pre">7B</span></code>, <code class="docutils literal notranslate"><span class="pre">14B</span></code>, <code class="docutils literal notranslate"><span class="pre">32B</span></code>, and <code class="docutils literal notranslate"><span class="pre">72B</span></code>. Most are under Apache 2.0, and <code class="docutils literal notranslate"><span class="pre">3B</span></code> is under Qwen Research.
+<a class="reference external" href="https://github.com/QwenLM/Qwen2.5">GitHub</a> |
+<a class="reference external" href="https://huggingface.co/models?search=Qwen/Qwen2.5">Hugging Face</a></p></li>
+<li><p><strong>Qwen2.5-Coder &amp; Qwen2.5-Math</strong> (late 2024): Specialized code (<code class="docutils literal notranslate"><span class="pre">0.5B</span></code> to <code class="docutils literal notranslate"><span class="pre">32B</span></code>) and math lineups.
+<a class="reference external" href="https://github.com/QwenLM/Qwen2.5-Coder">Coder GitHub</a> |
+<a class="reference external" href="https://github.com/QwenLM/Qwen2.5-Math">Math GitHub</a></p></li>
+<li><p><strong>QvQ &amp; QwQ-32B</strong> (December 2024 - March 2025): Visual reasoning (<code class="docutils literal notranslate"><span class="pre">QvQ</span></code>) and reasoning-focused <code class="docutils literal notranslate"><span class="pre">QwQ-32B</span></code> (Apache 2.0).
+<a class="reference external" href="https://huggingface.co/Qwen/QVQ-72B-Preview">QVQ-72B-Preview</a> |
+<a class="reference external" href="https://huggingface.co/Qwen/QwQ-32B">QwQ-32B</a></p></li>
+</ul>
+</section>
+<section id="qwen3-to-qwen3-8-open-releases">
+<h2>3. Qwen3 to Qwen3.8 Open Releases<a class="headerlink" href="#qwen3-to-qwen3-8-open-releases" title="Link to this heading">#</a></h2>
+<p><strong>Released:</strong> April 2025 - August 2026</p>
+<p>Next-generation open-weight releases. The <code class="docutils literal notranslate"><span class="pre">Max</span></code> and <code class="docutils literal notranslate"><span class="pre">Plus</span></code> tiers are mostly API-only, with one exception: <code class="docutils literal notranslate"><span class="pre">Qwen3.8-2.4T-A95B</span></code> is the open release of Qwen3.8-Max.</p>
+<ul class="simple">
+<li><p><strong>Qwen3 &amp; Qwen3-Next</strong> (April - September 2025): Apache 2.0, spanning dense (<code class="docutils literal notranslate"><span class="pre">0.6B</span></code> to <code class="docutils literal notranslate"><span class="pre">32B</span></code>) and MoE (<code class="docutils literal notranslate"><span class="pre">30B-A3B</span></code>, <code class="docutils literal notranslate"><span class="pre">235B-A22B</span></code>) models, plus coding/agentic releases such as <code class="docutils literal notranslate"><span class="pre">Qwen3-Coder</span></code> and <code class="docutils literal notranslate"><span class="pre">Qwen3-Coder-Next</span></code>.
+<a class="reference external" href="https://github.com/QwenLM/Qwen3">Qwen3 GitHub</a> |
+<a class="reference external" href="https://github.com/QwenLM/Qwen3-Coder">Qwen3-Coder GitHub</a> |
+<a class="reference external" href="https://huggingface.co/Qwen/Qwen3-Coder-Next">Qwen3-Coder-Next</a></p></li>
+<li><p><strong>Qwen3.5</strong> (February - March 2026): <code class="docutils literal notranslate"><span class="pre">397B-A17B</span></code>, <code class="docutils literal notranslate"><span class="pre">122B-A10B</span></code>, <code class="docutils literal notranslate"><span class="pre">35B-A3B</span></code>, <code class="docutils literal notranslate"><span class="pre">27B</span></code>, <code class="docutils literal notranslate"><span class="pre">9B</span></code>, <code class="docutils literal notranslate"><span class="pre">4B</span></code>, <code class="docutils literal notranslate"><span class="pre">2B</span></code>, and <code class="docutils literal notranslate"><span class="pre">0.8B</span></code>.
+<a class="reference external" href="https://github.com/QwenLM/Qwen3.5">GitHub</a> |
+<a class="reference external" href="https://huggingface.co/collections/Qwen/qwen35">Hugging Face collection</a> |
+<a class="reference external" href="https://huggingface.co/Qwen/Qwen3.5-397B-A17B">Qwen3.5-397B-A17B</a></p></li>
+<li><p><strong>Qwen3.6</strong> (April 2026): <code class="docutils literal notranslate"><span class="pre">35B-A3B</span></code> and <code class="docutils literal notranslate"><span class="pre">27B</span></code>, Apache 2.0.
+<a class="reference external" href="https://github.com/QwenLM/Qwen3.6">GitHub</a> |
+<a class="reference external" href="https://huggingface.co/collections/Qwen/qwen36">Hugging Face collection</a> |
+<a class="reference external" href="https://huggingface.co/Qwen/Qwen3.6-35B-A3B">Qwen3.6-35B-A3B</a> |
+<a class="reference external" href="https://huggingface.co/Qwen/Qwen3.6-27B">Qwen3.6-27B</a></p></li>
+</ul>
+<p>Qwen3.8 open tiers (August 2026), with the
+<a class="reference external" href="https://github.com/QwenLM/Qwen3.8">GitHub repo</a> and
+<a class="reference external" href="https://huggingface.co/collections/Qwen/qwen38">Hugging Face collection</a>:</p>
+<ul class="simple">
+<li><p><strong>Qwen3.8-27B</strong>: Dense, Apache 2.0.
+<a class="reference external" href="https://huggingface.co/Qwen/Qwen3.8-27B">Hugging Face</a></p></li>
+<li><p><strong>Qwen3.8-Flash-Next</strong>: <code class="docutils literal notranslate"><span class="pre">125B</span></code> total / <code class="docutils literal notranslate"><span class="pre">6B</span></code> active MoE (+ <code class="docutils literal notranslate"><span class="pre">51B</span></code> embeddings), Qwen Community License 1.0.
+<a class="reference external" href="https://huggingface.co/Qwen/Qwen3.8-Flash-Next">Hugging Face</a></p></li>
+<li><p><strong>Qwen3.8-2.4T-A95B</strong>: <code class="docutils literal notranslate"><span class="pre">2.4T</span></code> total / <code class="docutils literal notranslate"><span class="pre">95B</span></code> active MoE.
+<a class="reference external" href="https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B">Hugging Face</a></p></li>
+</ul>
+</section>
+<section id="multimodal-audio-omnimodal-image-models">
+<h2>4. Multimodal, Audio, Omnimodal &amp; Image Models<a class="headerlink" href="#multimodal-audio-omnimodal-image-models" title="Link to this heading">#</a></h2>
+<p>Specialized visual, speech/audio, and image generation releases in the Qwen family.</p>
+<ul class="simple">
+<li><p><strong>Vision-Language</strong> (<code class="docutils literal notranslate"><span class="pre">Qwen-VL</span></code>, <code class="docutils literal notranslate"><span class="pre">Qwen2-VL</span></code>, <code class="docutils literal notranslate"><span class="pre">Qwen2.5-VL</span></code>, <code class="docutils literal notranslate"><span class="pre">Qwen3-VL</span></code>): Open-weight dense and MoE checkpoints, including <code class="docutils literal notranslate"><span class="pre">2B</span></code>, <code class="docutils literal notranslate"><span class="pre">7B</span></code>, <code class="docutils literal notranslate"><span class="pre">32B</span></code>, and <code class="docutils literal notranslate"><span class="pre">72B</span></code> across earlier generations, plus <code class="docutils literal notranslate"><span class="pre">Qwen3-VL</span></code> variants.
+<a class="reference external" href="https://github.com/QwenLM/Qwen2-VL">Qwen2-VL</a> |
+<a class="reference external" href="https://github.com/QwenLM/Qwen2.5-VL">Qwen2.5-VL</a> |
+<a class="reference external" href="https://github.com/QwenLM/Qwen3-VL">Qwen3-VL</a></p></li>
+<li><p><strong>Audio &amp; Omnimodal</strong> (<code class="docutils literal notranslate"><span class="pre">Qwen2-Audio</span></code>, <code class="docutils literal notranslate"><span class="pre">Qwen2.5-Omni</span></code>, <code class="docutils literal notranslate"><span class="pre">Qwen3-Omni</span></code>): <code class="docutils literal notranslate"><span class="pre">Qwen2-Audio-7B</span></code> / <code class="docutils literal notranslate"><span class="pre">7B-Instruct</span></code> are Apache 2.0. <code class="docutils literal notranslate"><span class="pre">Qwen2.5-Omni</span></code> <code class="docutils literal notranslate"><span class="pre">7B</span></code> is Apache 2.0 and <code class="docutils literal notranslate"><span class="pre">3B</span></code> is Qwen Research.
+<a class="reference external" href="https://github.com/QwenLM/Qwen2-Audio">Qwen2-Audio</a> |
+<a class="reference external" href="https://github.com/QwenLM/Qwen2.5-Omni">Qwen2.5-Omni</a> |
+<a class="reference external" href="https://github.com/QwenLM/Qwen3-Omni">Qwen3-Omni</a></p></li>
+<li><p><strong>Image Generation</strong> (<code class="docutils literal notranslate"><span class="pre">Qwen-Image-2.1</span></code>, September 2026): Unified text-to-image and image editing model with a <code class="docutils literal notranslate"><span class="pre">7B</span></code> visual generation component, under the Qwen Research License.
+<a class="reference external" href="https://github.com/QwenLM/Qwen-Image-2.1">GitHub</a> |
+<a class="reference external" href="https://huggingface.co/Qwen/Qwen-Image-2.1">Hugging Face</a> |
+<a class="reference external" href="https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo">Turbo</a></p></li>
+</ul>
+</section>
+<section id="embeddings-speech-open-source-tooling">
+<h2>5. Embeddings, Speech &amp; Open-Source Tooling<a class="headerlink" href="#embeddings-speech-open-source-tooling" title="Link to this heading">#</a></h2>
+<p>Additional open-weight models and frameworks across Alibaba’s open AI ecosystem.</p>
+<ul class="simple">
+<li><p><strong>Embeddings &amp; Rerankers</strong>: <code class="docutils literal notranslate"><span class="pre">gte-Qwen</span></code> and the Qwen embedding/reranker series.
+<a class="reference external" href="https://github.com/QwenLM/Qwen3-Embedding">Qwen3-Embedding GitHub</a> |
+<a class="reference external" href="https://huggingface.co/Alibaba-NLP">gte-Qwen (Alibaba-NLP)</a></p></li>
+<li><p><strong>Speech &amp; Audio Tooling</strong>: Open-source speech recognition and synthesis.
+<a class="reference external" href="https://github.com/modelscope/FunASR">FunASR</a> |
+<a class="reference external" href="https://github.com/FunAudioLLM/CosyVoice">CosyVoice</a></p></li>
+<li><p><strong>Training &amp; Ecosystem Frameworks</strong>: Fine-tuning, deployment, and model hub tooling.
+<a class="reference external" href="https://github.com/modelscope/ms-swift">ms-swift</a> |
+<a class="reference external" href="https://github.com/modelscope/modelscope">ModelScope</a></p></li>
+</ul>
+<hr class="docutils" />
+<div class="toctree-wrapper compound">
+</div>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../AlephAlpha/index.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Aleph Alpha</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="../Allen-Institute-AI/index.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Allen Institute for AI</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#overview">Overview</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#qwen-qwen1-5-series">1. Qwen &amp; Qwen1.5 Series</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#qwen2-qwen2-5-series">2. Qwen2 &amp; Qwen2.5 Series</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#qwen3-to-qwen3-8-open-releases">3. Qwen3 to Qwen3.8 Open Releases</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#multimodal-audio-omnimodal-image-models">4. Multimodal, Audio, Omnimodal &amp; Image Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#embeddings-speech-open-source-tooling">5. Embeddings, Speech &amp; Open-Source Tooling</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Sherullah Mohtat
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2024 Sherullah Mohtat.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="../../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+<!-- Google Tag Manager -->
+<script>
+  (function (w, d, s, l, i) {
+    w[l] = w[l] || [];
+    w[l].push({
+      "gtm.start": new Date().getTime(),
+      event: "gtm.js",
+    });
+    var f = d.getElementsByTagName(s)[0],
+      j = d.createElement(s),
+      dl = l != "dataLayer" ? "&l=" + l : "";
+    j.async = true;
+    j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+    f.parentNode.insertBefore(j, f);
+  })(
+    window,
+    document,
+    "script",
+    "dataLayer",
+    "GTM-P4GQM59"
+  );
+</script>
+<!-- End Google Tag Manager -->
+
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

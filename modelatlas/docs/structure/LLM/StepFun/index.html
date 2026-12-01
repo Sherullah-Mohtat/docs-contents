@@ -1,0 +1,732 @@
+ 
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>StepFun &#8212; ModelAtlas</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="../../../../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=873836d9" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/style.css?v=d6ed2d86" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/plot_directive.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/custom.css?v=67d5fe8a" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/ad_style.css?v=34d129f9" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/navbar-scroll.css?v=4d5946c0" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/sidebar_design.css?v=d6312e27" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="../../../../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="../../../../_static/documentation_options.js?v=f9c1cefe"></script>
+    <script src="../../../../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../../../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../../_static/copybutton.js?v=f281be69"></script>
+    <script src="../../../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../../../../_static/design-tabs.js?v=f930bc37"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'docs/structure/LLM/StepFun/index';</script>
+    <script src="../../../../_static/js/custom.js?v=6f0278c6"></script>
+    <script src="../../../../_static/js/navbar-scroll.js?v=cb524ae2"></script>
+    <link rel="icon" href="../../../../_static/sherullah.png"/>
+    <link rel="index" title="Index" href="../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../search.html" />
+    <link rel="next" title="Suno" href="../Suno/index.html" />
+    <link rel="prev" title="Stability AI" href="../StabilityAI/index.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+<!-- Google Tag Manager (noscript) -->
+<noscript
+  ><iframe
+    src="https://www.googletagmanager.com/ns.html?id=GTM-P4GQM59"
+    height="0"
+    width="0"
+    style="display: none; visibility: hidden"
+  ></iframe
+></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<nav class="dask-nav container-fluid">
+  <ul>
+    <li class="logo">
+      <a href="https://docs.dask.org/">
+        <img
+          class="caption"
+          src="../../../../_static/images/dask-horizontal-white.svg"
+        />
+      </a>
+    </li>
+
+    <li>
+      <a href="https://docs.dask.org/">Dask</a>
+    </li>
+
+    <li>
+      <a href="https://distributed.dask.org/">Distributed</a>
+    </li>
+
+    <li>
+      <a href="https://ml.dask.org/">Dask ML</a>
+    </li>
+
+    <li>
+      <a href="https://examples.dask.org/">Examples</a>
+    </li>
+
+    <li>
+      <a href="https://docs.dask.org/en/latest/ecosystem.html">Ecosystem</a>
+    </li>
+
+    <li>
+      <a href="https://docs.dask.org/en/latest/support.html">Community</a>
+    </li>
+  </ul>
+</nav>
+
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="../../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+<nav class="dask-nav container-fluid navbar-scroll-wrap">
+
+  <!-- Left arrow -->
+  <button class="scroll-btn scroll-left" id="navLeft" aria-label="Scroll left">
+    &#10094;
+  </button>
+
+  <ul class="nav-scroll" id="nav-scroll">
+
+    <!-- Home = external site
+    <li>
+      <a href="" target="_blank" rel="noopener" class="nav-icon">
+        <img src="../../../../_static/images/logo/home48.png" alt="Home" />
+      </a>
+    </li>
+ -->
+    <!-- pathto inside repository project-->
+    <li class="">
+      <a href="../../../../index.html">ModelAtlas</a>
+    </li>
+  </ul>
+
+
+  <!-- Right arrow -->
+  <button class="scroll-btn scroll-right" id="navRight" aria-label="Scroll right">
+    &#10095;
+  </button>
+</nav>
+
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+
+<a class="navbar-brand logo" href="_static/images/dask-horizontal-white.svg">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">ModelAtlas</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Model Directory</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../index.html">Model Directory</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 has-children"><a class="reference internal" href="../01_AI/index.html">01.AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../AI21Labs/index.html">AI21 Labs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../AlephAlpha/index.html">Aleph Alpha</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Alibaba/index.html">Alibaba</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Allen-Institute-AI/index.html">Allen Institute for AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Apple/index.html">Apple</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../ArceeAI/index.html">Arcee AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Baidu/index.html">Baidu</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../BFL/index.html">Black Forest Labs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../ByteDance/index.html">ByteDance</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../CohereLabs/index.html">Cohere / Cohere Labs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Databricks/index.html">Databricks</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../DeepSeek/index.html">DeepSeek</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../EleutherAI/index.html">EleutherAI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../FishAudio/index.html">Fish Audio</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Genmo/index.html">Genmo</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../google/index.html">Google</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../HuggingFace/index.html">Hugging Face / BigScience</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../IBM/index.html">IBM</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Krutrim/index.html">Krutrim (Ola)</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Kyutai/index.html">Kyutai</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../LG-AI/index.html">LG AI Research</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Lightricks/index.html">Lightricks</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Liquid-AI/index.html">Liquid AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Meta/index.html">Meta</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Microsoft/index.html">Microsoft</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2"><a class="reference internal" href="../MiniMax/index.html">MiniMax</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Mistral-AI/index.html">Mistral AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Moonshot-AI/index.html">Moonshot AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Naver/index.html">Naver</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Nous-Research/index.html">Nous Research</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Nvidia/index.html">NVIDIA</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenAI/index.html">OpenAI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Pleias/index.html">Pleias</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Reka-AI/index.html">Reka AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Salesforce/index.html">Salesforce</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Sarvam-AI/index.html">Sarvam AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../ServiceNow-BigCode/index.html">ServiceNow / BigCode</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../StabilityAI/index.html">Stability AI</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">StepFun</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Suno/index.html">Suno</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Technology-Innovation-Institute/index.html">Technology Innovation Institute</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Tencent/index.html">Tencent</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Thinking-Machines-Lab/index.html">Thinking Machines Lab</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Together-AI/index.html">Together AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Upstage/index.html">Upstage</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../xAI/index.html">xAI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../ZhipuAI/index.html">Zhipu AI (Z.ai)</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Local AI Ecosystem</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../explanation/backend-engines/index.html">Backend Engines</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/backend-engines/ollama.html">Ollama</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/backend-engines/vllm.html">vLLM</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/backend-engines/lm-studio.html">LM Studio</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../explanation/graphical-frontends/index.html">Graphical Frontends</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/graphical-frontends/webui.html">Open WebUI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/graphical-frontends/librechat.html">LibreChat</a></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>StepFun</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#overview">Overview</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-5-step-3-7-step-3-5-frontier-reasoning-agentic-moe-models">1. Step 5, Step 3.7 &amp; Step 3.5 Frontier Reasoning &amp; Agentic MoE Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step3-multimodal-vision-language-gui-agent-research-theorem-proving-models">2. Step3 Multimodal Vision-Language, GUI Agent, Research &amp; Theorem-Proving Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-audio-end-to-end-speech-audio-reasoning-editing-models">3. Step-Audio End-to-End Speech, Audio Reasoning &amp; Editing Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-video-step1x-image-editing-autoregressive-image-3d-generation-models">4. Step-Video &amp; Step1X Image Editing, Autoregressive Image &amp; 3D Generation Models</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="stepfun">
+<h1>StepFun<a class="headerlink" href="#stepfun" title="Link to this heading">#</a></h1>
+<p>Open-weight models from StepFun (<code class="docutils literal notranslate"><span class="pre">stepfun-ai</span></code>), listed by model family. Proprietary API-only models such as <code class="docutils literal notranslate"><span class="pre">Step-1</span></code> / <code class="docutils literal notranslate"><span class="pre">1V</span></code> / <code class="docutils literal notranslate"><span class="pre">1o</span></code>, <code class="docutils literal notranslate"><span class="pre">Step-2</span></code>, <code class="docutils literal notranslate"><span class="pre">Step-1X</span></code> API endpoints, <code class="docutils literal notranslate"><span class="pre">Step-2X-Large</span></code>, <code class="docutils literal notranslate"><span class="pre">StepAudio</span> <span class="pre">3</span> <span class="pre">Realtime</span></code> / <code class="docutils literal notranslate"><span class="pre">TTS</span></code> / <code class="docutils literal notranslate"><span class="pre">Gen</span></code> / <code class="docutils literal notranslate"><span class="pre">Music</span></code> / <code class="docutils literal notranslate"><span class="pre">ASR</span></code>, and <code class="docutils literal notranslate"><span class="pre">StepAudio</span> <span class="pre">2.5</span></code> are excluded.</p>
+<ul class="simple">
+<li><p>Hugging Face organization: <a class="reference external" href="https://huggingface.co/stepfun-ai">https://huggingface.co/stepfun-ai</a></p></li>
+<li><p>GitHub organization: <a class="github reference external" href="https://github.com/stepfun-ai">stepfun-ai</a></p></li>
+</ul>
+<section id="overview">
+<h2>Overview<a class="headerlink" href="#overview" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<colgroup>
+<col style="width: 5.0%" />
+<col style="width: 30.0%" />
+<col style="width: 25.0%" />
+<col style="width: 40.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>#</p></th>
+<th class="head"><p>Series</p></th>
+<th class="head"><p>Released</p></th>
+<th class="head"><p>Focus</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1</p></td>
+<td><p>Step 5, 3.7 &amp; 3.5</p></td>
+<td><p>Jan - Oct 2026</p></td>
+<td><p>Frontier sparse MoE reasoning and agentic models</p></td>
+</tr>
+<tr class="row-odd"><td><p>2</p></td>
+<td><p>Step3, VLM, OCR &amp; Agents</p></td>
+<td><p>2024 - 2026</p></td>
+<td><p>Vision-language, GUI agents, research, theorem proving</p></td>
+</tr>
+<tr class="row-even"><td><p>3</p></td>
+<td><p>Step-Audio</p></td>
+<td><p>2025 - 2026</p></td>
+<td><p>End-to-end speech and audio reasoning</p></td>
+</tr>
+<tr class="row-odd"><td><p>4</p></td>
+<td><p>Step-Video, NextStep &amp; Step1X</p></td>
+<td><p>2025</p></td>
+<td><p>Video, image, and 3D generation</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="step-5-step-3-7-step-3-5-frontier-reasoning-agentic-moe-models">
+<h2>1. Step 5, Step 3.7 &amp; Step 3.5 Frontier Reasoning &amp; Agentic MoE Models<a class="headerlink" href="#step-5-step-3-7-step-3-5-frontier-reasoning-agentic-moe-models" title="Link to this heading">#</a></h2>
+<p><strong>Released:</strong> January - October 2026</p>
+<p>Sparse Mixture-of-Experts (MoE) reasoning, coding, and long-horizon agentic foundation models with up to <code class="docutils literal notranslate"><span class="pre">1M</span></code>-token context.</p>
+<ul class="simple">
+<li><p><strong>Step 5 Preview</strong> (October 14, 2026, StepFun Model License 1.0): <code class="docutils literal notranslate"><span class="pre">~600B</span></code> total / <code class="docutils literal notranslate"><span class="pre">27B</span></code> active sparse MoE with a <code class="docutils literal notranslate"><span class="pre">1M</span></code> context for repository-level software engineering, long-horizon tool use, and professional knowledge work with a focus on finance. Text and image input.
+<a class="reference external" href="https://huggingface.co/collections/stepfun-ai/step-5-preview">Collection</a> |
+<a class="reference external" href="https://huggingface.co/stepfun-ai/Step-5-Preview">Step-5-Preview</a> |
+<a class="reference external" href="https://huggingface.co/stepfun-ai/Step-5-Preview-BF16">BF16</a> |
+<a class="reference external" href="https://huggingface.co/stepfun-ai/Step-5-Preview-NVFP4">NVFP4</a></p></li>
+<li><p><strong>Step 3.7 Flash</strong> (2026): Natively multimodal vision-language MoE derived from Step-3.5-Flash, with a <code class="docutils literal notranslate"><span class="pre">256K</span></code> context for agentic developer workflows (45 layers, 288 experts, 8 active per token, and a <code class="docutils literal notranslate"><span class="pre">1.8B</span></code> ViT vision encoder for image and video). The model docs I saw list <code class="docutils literal notranslate"><span class="pre">198B</span></code> total / <code class="docutils literal notranslate"><span class="pre">13B</span></code> active.
+<a class="reference external" href="https://huggingface.co/collections/stepfun-ai/step-37-flash">Collection</a> |
+<a class="reference external" href="https://huggingface.co/stepfun-ai/Step-3.7-Flash">Step-3.7-Flash</a></p></li>
+<li><p><strong>Step 3.5 Flash series</strong> (January - March 2026, Apache 2.0): <code class="docutils literal notranslate"><span class="pre">196B</span></code> to <code class="docutils literal notranslate"><span class="pre">199B</span></code> total / <code class="docutils literal notranslate"><span class="pre">11B</span></code> active sparse MoE for reasoning and agentic coding with a <code class="docutils literal notranslate"><span class="pre">256K</span></code> context. FP8, Int8, and GGUF variants, plus Base and Base-Midtrain checkpoints.
+<a class="reference external" href="https://huggingface.co/collections/stepfun-ai/step-35-flash">Collection</a> |
+<a class="reference external" href="https://huggingface.co/stepfun-ai/Step-3.5-Flash">Step-3.5-Flash</a> |
+<a class="reference external" href="https://huggingface.co/stepfun-ai/Step-3.5-Flash-Base">Base</a></p></li>
+</ul>
+</section>
+<section id="step3-multimodal-vision-language-gui-agent-research-theorem-proving-models">
+<h2>2. Step3 Multimodal Vision-Language, GUI Agent, Research &amp; Theorem-Proving Models<a class="headerlink" href="#step3-multimodal-vision-language-gui-agent-research-theorem-proving-models" title="Link to this heading">#</a></h2>
+<p><strong>Released:</strong> 2024 - 2026 | <strong>License:</strong> Apache 2.0 / MIT</p>
+<p>Open-weight multimodal reasoning VLMs, OCR systems, GUI navigation agents, deep-research agents, and formal mathematics provers.</p>
+<ul class="simple">
+<li><p><strong>Step3 &amp; Step3-VL-10B</strong> (July 2025 - January 2026): <code class="docutils literal notranslate"><span class="pre">321B</span></code> total / <code class="docutils literal notranslate"><span class="pre">38B</span></code> active MoE vision-language reasoning model with Multi-Matrix Factorization Attention (MFA) and <code class="docutils literal notranslate"><span class="pre">65K</span></code> context, plus compact <code class="docutils literal notranslate"><span class="pre">10B</span></code> dense multimodal checkpoints.
+<a class="reference external" href="https://huggingface.co/collections/stepfun-ai/step3">Step3 collection</a> |
+<a class="reference external" href="https://huggingface.co/collections/stepfun-ai/step3-vl-10b">Step3-VL-10B collection</a> |
+<a class="reference external" href="https://huggingface.co/stepfun-ai/step3">step3</a></p></li>
+<li><p><strong>GOT-OCR 2.0</strong> (2024 - 2025): <code class="docutils literal notranslate"><span class="pre">580M</span></code> end-to-end General OCR Theory model for plain text, formatted documents, math formulas, charts, and sheet music.
+<a class="reference external" href="https://huggingface.co/stepfun-ai/GOT-OCR2_0">GOT-OCR2_0</a> |
+<a class="reference external" href="https://huggingface.co/stepfun-ai/GOT-OCR-2.0-hf">GOT-OCR-2.0-hf</a></p></li>
+<li><p><strong>Step-GUI &amp; GELab GUI agents</strong>: Autonomous desktop and smartphone GUI perception and action agents.
+<a class="reference external" href="https://huggingface.co/collections/stepfun-ai/step-agent">Step-Agent collection</a></p></li>
+<li><p><strong>Step-DeepResearch, StepFun-Formalizer &amp; StepFun-Prover</strong> (2025): Agentic deep-research models, Lean 4 autoformalization models, and formal theorem provers.
+<a class="reference external" href="https://huggingface.co/collections/stepfun-ai/stepfun-formalizer">Formalizer</a> |
+<a class="reference external" href="https://huggingface.co/collections/stepfun-ai/stepfun-prover-preview">Prover Preview</a> |
+<a class="reference external" href="https://huggingface.co/collections/stepfun-ai/pacore">PaCoRe</a></p></li>
+</ul>
+</section>
+<section id="step-audio-end-to-end-speech-audio-reasoning-editing-models">
+<h2>3. Step-Audio End-to-End Speech, Audio Reasoning &amp; Editing Models<a class="headerlink" href="#step-audio-end-to-end-speech-audio-reasoning-editing-models" title="Link to this heading">#</a></h2>
+<p><strong>Released:</strong> 2025 - 2026 | <strong>License:</strong> Apache 2.0 |
+<a class="reference external" href="https://huggingface.co/collections/stepfun-ai/step-audio">Collection</a> |
+<a class="reference external" href="https://github.com/stepfun-ai/Step-Audio">GitHub</a></p>
+<p>Open-weight end-to-end audio-language models, test-time compute audio reasoning, speech-to-speech dialogue systems, and expressive audio editors.</p>
+<ul class="simple">
+<li><p><strong>Step-Audio-R1 &amp; R1.1</strong> (November - December 2025): First open-weight audio reasoning language models, with test-time compute scaling and dual-brain low-latency spoken dialogue.
+<a class="reference external" href="https://huggingface.co/stepfun-ai/Step-Audio-R1">R1</a> |
+<a class="reference external" href="https://huggingface.co/stepfun-ai/Step-Audio-R1.1">R1.1</a></p></li>
+<li><p><strong>Step-Audio 2 series</strong> (August 2025): <code class="docutils literal notranslate"><span class="pre">8B</span></code> end-to-end multimodal audio understanding, reasoning, and speech conversation models.
+<a class="reference external" href="https://huggingface.co/stepfun-ai/Step-Audio-2-mini">Step-Audio-2-mini</a> |
+<a class="reference external" href="https://huggingface.co/stepfun-ai/Step-Audio-2-mini-Base">Base</a> |
+<a class="reference external" href="https://huggingface.co/stepfun-ai/Step-Audio-2-mini-Think">Think</a></p></li>
+<li><p><strong>Step-Audio-EditX</strong> (November 2025): <code class="docutils literal notranslate"><span class="pre">3B</span></code> RL-trained LLM audio editor for emotion, speaking style, paralinguistics, and zero-shot voice cloning.
+<a class="reference external" href="https://huggingface.co/stepfun-ai/Step-Audio-EditX">EditX</a> |
+<a class="reference external" href="https://huggingface.co/stepfun-ai/Step-Audio-EditX-AWQ-4bit">AWQ-4bit</a></p></li>
+<li><p><strong>Step-Audio 1.0 series</strong> (February - April 2025): <code class="docutils literal notranslate"><span class="pre">130B</span></code> spoken dialogue model, the AQAA end-to-end speech model, <code class="docutils literal notranslate"><span class="pre">3B</span></code> dual-codebook TTS, and discrete speech tokenizer.
+<a class="reference external" href="https://huggingface.co/stepfun-ai/Step-Audio-Chat">Step-Audio-Chat</a> |
+<a class="reference external" href="https://huggingface.co/stepfun-ai/Step-Audio-AQAA">AQAA</a> |
+<a class="reference external" href="https://huggingface.co/stepfun-ai/Step-Audio-TTS-3B">TTS-3B</a> |
+<a class="reference external" href="https://huggingface.co/stepfun-ai/Step-Audio-Tokenizer">Tokenizer</a></p></li>
+</ul>
+</section>
+<section id="step-video-step1x-image-editing-autoregressive-image-3d-generation-models">
+<h2>4. Step-Video &amp; Step1X Image Editing, Autoregressive Image &amp; 3D Generation Models<a class="headerlink" href="#step-video-step1x-image-editing-autoregressive-image-3d-generation-models" title="Link to this heading">#</a></h2>
+<p><strong>Released:</strong> 2025 | <strong>License:</strong> Apache 2.0 / MIT</p>
+<p>Open-weight video diffusion transformers, autoregressive image generators, instruction-based image editors, and 3D asset synthesis pipelines.</p>
+<ul class="simple">
+<li><p><strong>Step-Video-T2V &amp; Step-Video-TI2V</strong> (February - March 2025): <code class="docutils literal notranslate"><span class="pre">30B</span></code> text-to-video and text-driven image-to-video diffusion transformers generating up to 204 frames with a 3D-VAE and bilingual text encoders.
+<a class="reference external" href="https://github.com/stepfun-ai/Step-Video-T2V">GitHub</a> |
+<a class="reference external" href="https://huggingface.co/stepfun-ai/stepvideo-t2v">stepvideo-t2v</a> |
+<a class="reference external" href="https://huggingface.co/stepfun-ai/stepvideo-ti2v">stepvideo-ti2v</a></p></li>
+<li><p><strong>NextStep-1 &amp; Step1X-Edit series</strong> (April - August 2025): <code class="docutils literal notranslate"><span class="pre">14B</span></code> autoregressive continuous-token image generation and editing (<code class="docutils literal notranslate"><span class="pre">NextStep-1</span></code>) and reasoning-enhanced instruction-based image editors (<code class="docutils literal notranslate"><span class="pre">Step1X-Edit</span></code>).
+<a class="reference external" href="https://huggingface.co/collections/stepfun-ai/nextstep-1">NextStep-1 collection</a> |
+<a class="reference external" href="https://github.com/stepfun-ai/Step1X-Edit">GitHub (Step1X-Edit)</a> |
+<a class="reference external" href="https://huggingface.co/stepfun-ai/Step1X-Edit">Step1X-Edit</a></p></li>
+<li><p><strong>Step1X-3D</strong> (May 2025): Two-stage high-fidelity textured 3D mesh geometry and texture generation model.
+<a class="reference external" href="https://github.com/stepfun-ai/Step1X-3D">GitHub</a> |
+<a class="reference external" href="https://huggingface.co/stepfun-ai/Step1X-3D">Hugging Face</a></p></li>
+</ul>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../StabilityAI/index.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Stability AI</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="../Suno/index.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Suno</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#overview">Overview</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-5-step-3-7-step-3-5-frontier-reasoning-agentic-moe-models">1. Step 5, Step 3.7 &amp; Step 3.5 Frontier Reasoning &amp; Agentic MoE Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step3-multimodal-vision-language-gui-agent-research-theorem-proving-models">2. Step3 Multimodal Vision-Language, GUI Agent, Research &amp; Theorem-Proving Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-audio-end-to-end-speech-audio-reasoning-editing-models">3. Step-Audio End-to-End Speech, Audio Reasoning &amp; Editing Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-video-step1x-image-editing-autoregressive-image-3d-generation-models">4. Step-Video &amp; Step1X Image Editing, Autoregressive Image &amp; 3D Generation Models</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Sherullah Mohtat
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2024 Sherullah Mohtat.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="../../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+<!-- Google Tag Manager -->
+<script>
+  (function (w, d, s, l, i) {
+    w[l] = w[l] || [];
+    w[l].push({
+      "gtm.start": new Date().getTime(),
+      event: "gtm.js",
+    });
+    var f = d.getElementsByTagName(s)[0],
+      j = d.createElement(s),
+      dl = l != "dataLayer" ? "&l=" + l : "";
+    j.async = true;
+    j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+    f.parentNode.insertBefore(j, f);
+  })(
+    window,
+    document,
+    "script",
+    "dataLayer",
+    "GTM-P4GQM59"
+  );
+</script>
+<!-- End Google Tag Manager -->
+
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

@@ -1,0 +1,150 @@
+/* ===============================
+     Sidebar Design (Dask Theme)
+   =============================== */
+
+/* Remove underline and improve spacing */
+.bd-sidebar .nav li > a {
+    text-decoration: none !important;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+/* Hover effect */
+.bd-sidebar .nav li > a:hover {
+    text-decoration: none !important;
+    background-color: #e6f0ff;
+    color: #000;
+}
+
+/* Active/current page */
+.bd-sidebar .nav li.current > a {
+    background-color: #cce0ff;
+    font-weight: 600;
+}
+
+/* Optional: slight movement (modern feel) */
+.bd-sidebar .nav li > a:hover {
+    transform: translateX(3px);
+}
+
+/*==========================================================================================================*/
+
+/* ===============================
+     Right Sidebar / Contents Design
+   =============================== */
+
+/* Right sidebar container */
+.bd-toc {
+    padding: 12px;
+}
+
+/* Contents title */
+.bd-toc .tocsection {
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 10px;
+}
+
+/* Right sidebar links */
+.bd-toc nav a {
+    text-decoration: none !important;
+    padding: 6px 10px;
+    border-radius: 6px;
+    display: block;
+    transition: all 0.2s ease;
+    color: #374151;
+}
+
+/* Hover effect */
+.bd-toc nav a:hover {
+    text-decoration: none !important;
+    background-color: #e6f0ff;
+    color: #2563eb;
+    transform: translateX(3px);
+}
+
+/* Active section */
+.bd-toc nav li.active > a,
+.bd-toc nav a.active {
+    background-color: #cce0ff;
+    color: #1d4ed8;
+    font-weight: 600;
+}
+
+/* Nested items */
+.bd-toc nav ul ul a {
+    font-size: 0.9rem;
+    padding-left: 18px;
+}
+
+/*===============================================================================================================*/
+
+/* ===============================
+     Previous / Next Navigation
+   =============================== */
+
+/* Container */
+.prev-next-area {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+/* Both buttons */
+.prev-next-area a {
+    flex: 1;
+    padding: 0px 0px;
+    border-radius: 10px;
+    text-decoration: none !important;
+    background-color: #f3f4f6;
+    transition: all 0.2s ease;
+    border: 1px solid #e5e7eb;
+}
+
+/* Hover effect */
+.prev-next-area a:hover {
+    background-color: #e6f0ff;
+    border-color: #cce0ff;
+    transform: translateY(-2px);
+}
+
+/* Previous (left) */
+.prev-next-area .prev {
+    text-align: left;
+}
+
+/* Next (right) */
+.prev-next-area .next {
+    text-align: right;
+}
+
+/* Label text (Previous / Next) */
+.prev-next-area span.prev-next-label {
+    display: block;
+    font-size: 12px;
+    color: #6b7280;
+    margin-bottom: 4px;
+}
+
+/* Link title */
+.prev-next-area span.prev-next-title {
+    font-weight: 600;
+    color: #1f2937;
+}
+
+
+/* ===============================
+     Remove underline from Previous / Next links
+   =============================== */
+
+/* Strong Dask/Sphinx override */
+.prev-next-area a *,
+.prev-next-area a:hover * {
+    text-decoration: none !important;
+    border-bottom: none !important;
+}
+
+
+

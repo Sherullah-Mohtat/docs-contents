@@ -1,0 +1,742 @@
+ 
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>IBM &#8212; ModelAtlas</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="../../../../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=873836d9" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/style.css?v=d6ed2d86" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/plot_directive.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/custom.css?v=67d5fe8a" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/ad_style.css?v=34d129f9" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/navbar-scroll.css?v=4d5946c0" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/sidebar_design.css?v=d6312e27" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="../../../../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="../../../../_static/documentation_options.js?v=f9c1cefe"></script>
+    <script src="../../../../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../../../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../../_static/copybutton.js?v=f281be69"></script>
+    <script src="../../../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../../../../_static/design-tabs.js?v=f930bc37"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'docs/structure/LLM/IBM/index';</script>
+    <script src="../../../../_static/js/custom.js?v=6f0278c6"></script>
+    <script src="../../../../_static/js/navbar-scroll.js?v=cb524ae2"></script>
+    <link rel="icon" href="../../../../_static/sherullah.png"/>
+    <link rel="index" title="Index" href="../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../search.html" />
+    <link rel="next" title="Krutrim (Ola)" href="../Krutrim/index.html" />
+    <link rel="prev" title="Hugging Face / BigScience" href="../HuggingFace/index.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+<!-- Google Tag Manager (noscript) -->
+<noscript
+  ><iframe
+    src="https://www.googletagmanager.com/ns.html?id=GTM-P4GQM59"
+    height="0"
+    width="0"
+    style="display: none; visibility: hidden"
+  ></iframe
+></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<nav class="dask-nav container-fluid">
+  <ul>
+    <li class="logo">
+      <a href="https://docs.dask.org/">
+        <img
+          class="caption"
+          src="../../../../_static/images/dask-horizontal-white.svg"
+        />
+      </a>
+    </li>
+
+    <li>
+      <a href="https://docs.dask.org/">Dask</a>
+    </li>
+
+    <li>
+      <a href="https://distributed.dask.org/">Distributed</a>
+    </li>
+
+    <li>
+      <a href="https://ml.dask.org/">Dask ML</a>
+    </li>
+
+    <li>
+      <a href="https://examples.dask.org/">Examples</a>
+    </li>
+
+    <li>
+      <a href="https://docs.dask.org/en/latest/ecosystem.html">Ecosystem</a>
+    </li>
+
+    <li>
+      <a href="https://docs.dask.org/en/latest/support.html">Community</a>
+    </li>
+  </ul>
+</nav>
+
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="../../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+<nav class="dask-nav container-fluid navbar-scroll-wrap">
+
+  <!-- Left arrow -->
+  <button class="scroll-btn scroll-left" id="navLeft" aria-label="Scroll left">
+    &#10094;
+  </button>
+
+  <ul class="nav-scroll" id="nav-scroll">
+
+    <!-- Home = external site
+    <li>
+      <a href="" target="_blank" rel="noopener" class="nav-icon">
+        <img src="../../../../_static/images/logo/home48.png" alt="Home" />
+      </a>
+    </li>
+ -->
+    <!-- pathto inside repository project-->
+    <li class="">
+      <a href="../../../../index.html">ModelAtlas</a>
+    </li>
+  </ul>
+
+
+  <!-- Right arrow -->
+  <button class="scroll-btn scroll-right" id="navRight" aria-label="Scroll right">
+    &#10095;
+  </button>
+</nav>
+
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+
+<a class="navbar-brand logo" href="_static/images/dask-horizontal-white.svg">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">ModelAtlas</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Model Directory</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../index.html">Model Directory</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 has-children"><a class="reference internal" href="../01_AI/index.html">01.AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../AI21Labs/index.html">AI21 Labs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../AlephAlpha/index.html">Aleph Alpha</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Alibaba/index.html">Alibaba</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Allen-Institute-AI/index.html">Allen Institute for AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Apple/index.html">Apple</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../ArceeAI/index.html">Arcee AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Baidu/index.html">Baidu</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../BFL/index.html">Black Forest Labs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../ByteDance/index.html">ByteDance</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../CohereLabs/index.html">Cohere / Cohere Labs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Databricks/index.html">Databricks</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../DeepSeek/index.html">DeepSeek</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../EleutherAI/index.html">EleutherAI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../FishAudio/index.html">Fish Audio</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Genmo/index.html">Genmo</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../google/index.html">Google</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../HuggingFace/index.html">Hugging Face / BigScience</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 current active has-children"><a class="current reference internal" href="#">IBM</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Krutrim/index.html">Krutrim (Ola)</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Kyutai/index.html">Kyutai</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../LG-AI/index.html">LG AI Research</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Lightricks/index.html">Lightricks</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Liquid-AI/index.html">Liquid AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Meta/index.html">Meta</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Microsoft/index.html">Microsoft</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2"><a class="reference internal" href="../MiniMax/index.html">MiniMax</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Mistral-AI/index.html">Mistral AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Moonshot-AI/index.html">Moonshot AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Naver/index.html">Naver</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Nous-Research/index.html">Nous Research</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Nvidia/index.html">NVIDIA</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenAI/index.html">OpenAI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Pleias/index.html">Pleias</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Reka-AI/index.html">Reka AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Salesforce/index.html">Salesforce</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Sarvam-AI/index.html">Sarvam AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../ServiceNow-BigCode/index.html">ServiceNow / BigCode</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../StabilityAI/index.html">Stability AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../StepFun/index.html">StepFun</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Suno/index.html">Suno</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Technology-Innovation-Institute/index.html">Technology Innovation Institute</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Tencent/index.html">Tencent</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Thinking-Machines-Lab/index.html">Thinking Machines Lab</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Together-AI/index.html">Together AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Upstage/index.html">Upstage</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../xAI/index.html">xAI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../ZhipuAI/index.html">Zhipu AI (Z.ai)</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Local AI Ecosystem</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../explanation/backend-engines/index.html">Backend Engines</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/backend-engines/ollama.html">Ollama</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/backend-engines/vllm.html">vLLM</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/backend-engines/lm-studio.html">LM Studio</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../explanation/graphical-frontends/index.html">Graphical Frontends</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/graphical-frontends/webui.html">Open WebUI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/graphical-frontends/librechat.html">LibreChat</a></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>IBM</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#overview">Overview</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#granite-language-reasoning-models">1. Granite Language &amp; Reasoning Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#granite-switch-modular-models">2. Granite Switch Modular Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#granite-vision-document-ai-models">3. Granite Vision &amp; Document AI Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#granite-speech-models">4. Granite Speech Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#granite-guardian-safety-guardrail-models">5. Granite Guardian Safety &amp; Guardrail Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#granite-embedding-time-series-models">6. Granite Embedding &amp; Time Series Models</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="ibm">
+<h1>IBM<a class="headerlink" href="#ibm" title="Link to this heading">#</a></h1>
+<p>Open-weight Granite models from IBM, listed by model family.</p>
+<ul class="simple">
+<li><p>Hugging Face organization: <a class="reference external" href="https://huggingface.co/ibm-granite">https://huggingface.co/ibm-granite</a></p></li>
+<li><p>Hugging Face collections: <a class="reference external" href="https://huggingface.co/ibm-granite/collections">https://huggingface.co/ibm-granite/collections</a></p></li>
+<li><p>GitHub organization: <a class="github reference external" href="https://github.com/ibm-granite">ibm-granite</a></p></li>
+<li><p>Granite site: <a class="reference external" href="https://www.ibm.com/granite">https://www.ibm.com/granite</a></p></li>
+</ul>
+<section id="overview">
+<h2>Overview<a class="headerlink" href="#overview" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<colgroup>
+<col style="width: 5.0%" />
+<col style="width: 30.0%" />
+<col style="width: 25.0%" />
+<col style="width: 40.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>#</p></th>
+<th class="head"><p>Series</p></th>
+<th class="head"><p>Released</p></th>
+<th class="head"><p>Focus</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1</p></td>
+<td><p>Granite Language &amp; Reasoning</p></td>
+<td><p>2024 - 2026</p></td>
+<td><p>Enterprise text, reasoning, coding, tool calling, RAG</p></td>
+</tr>
+<tr class="row-odd"><td><p>2</p></td>
+<td><p>Granite Switch</p></td>
+<td><p>October 2026</p></td>
+<td><p>Single-checkpoint modular models with switchable adapters</p></td>
+</tr>
+<tr class="row-even"><td><p>3</p></td>
+<td><p>Granite Vision &amp; Document AI</p></td>
+<td><p>2024 - 2026</p></td>
+<td><p>Documents, charts, and visual inputs</p></td>
+</tr>
+<tr class="row-odd"><td><p>4</p></td>
+<td><p>Granite Speech</p></td>
+<td><p>2026</p></td>
+<td><p>Transcription, translation, edge speech</p></td>
+</tr>
+<tr class="row-even"><td><p>5</p></td>
+<td><p>Granite Guardian</p></td>
+<td><p>2024 - 2026</p></td>
+<td><p>Safety and guardrail models</p></td>
+</tr>
+<tr class="row-odd"><td><p>6</p></td>
+<td><p>Embedding &amp; Time Series</p></td>
+<td><p>2024 - 2026</p></td>
+<td><p>Semantic embeddings and forecasting</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="granite-language-reasoning-models">
+<h2>1. Granite Language &amp; Reasoning Models<a class="headerlink" href="#granite-language-reasoning-models" title="Link to this heading">#</a></h2>
+<p><strong>License:</strong> primarily Apache 2.0</p>
+<p>Enterprise text generation, step-by-step reasoning, coding, tool calling, RAG, and multilingual workflows across edge, hybrid, and server scales.</p>
+<ul class="simple">
+<li><p><strong>Granite 4.2</strong> (2026): Dense reasoning models in <code class="docutils literal notranslate"><span class="pre">3B</span></code>, <code class="docutils literal notranslate"><span class="pre">8B</span></code>, and <code class="docutils literal notranslate"><span class="pre">30B</span></code> with flexible thinking modes (full thinking, low-effort, non-thinking), reasoning-augmented tool calling, and <code class="docutils literal notranslate"><span class="pre">128K</span></code> to <code class="docutils literal notranslate"><span class="pre">512K</span></code> context windows. FP8 variants are also available.
+<a class="reference external" href="https://research.ibm.com/blog/introducing-granite-4-2">Announcement</a> |
+<a class="reference external" href="https://huggingface.co/ibm-granite/granite-4.2-3b">granite-4.2-3b</a> |
+<a class="reference external" href="https://huggingface.co/ibm-granite/granite-4.2-8b">8b</a> |
+<a class="reference external" href="https://huggingface.co/ibm-granite/granite-4.2-30b">30b</a></p></li>
+<li><p><strong>Granite 4.1</strong>: <code class="docutils literal notranslate"><span class="pre">3B</span></code>, <code class="docutils literal notranslate"><span class="pre">8B</span></code>, and <code class="docutils literal notranslate"><span class="pre">30B</span></code> enterprise language models (<code class="docutils literal notranslate"><span class="pre">128K</span></code> native context, extendable to <code class="docutils literal notranslate"><span class="pre">512K</span></code>) for governed extraction, private RAG, and bounded tool workflows. Base and GGUF variants.
+<a class="reference external" href="https://huggingface.co/ibm-granite/granite-4.1-3b">granite-4.1-3b</a> |
+<a class="reference external" href="https://huggingface.co/ibm-granite/granite-4.1-8b">8b</a> |
+<a class="reference external" href="https://huggingface.co/ibm-granite/granite-4.1-30b">30b</a></p></li>
+<li><p><strong>Granite 4.0 &amp; Hybrid</strong>: Compact, micro, and hybrid-architecture checkpoints (<code class="docutils literal notranslate"><span class="pre">Granite-4.0-H-Small</span></code>, <code class="docutils literal notranslate"><span class="pre">H-Tiny</span></code>, <code class="docutils literal notranslate"><span class="pre">H-Micro</span></code>, <code class="docutils literal notranslate"><span class="pre">granite-4.0-micro</span></code>, <code class="docutils literal notranslate"><span class="pre">granite-4.0-1b</span></code>, <code class="docutils literal notranslate"><span class="pre">granite-4.0-350m</span></code>, <code class="docutils literal notranslate"><span class="pre">4.0-h-350m</span></code>, <code class="docutils literal notranslate"><span class="pre">4.0-h-1b</span></code>) for low-latency and resource-constrained deployments.
+<a class="reference external" href="https://huggingface.co/ibm-granite/collections">Hugging Face collections</a></p></li>
+<li><p><strong>Granite 3.x</strong> (<code class="docutils literal notranslate"><span class="pre">3.0</span></code>, <code class="docutils literal notranslate"><span class="pre">3.1</span></code>, <code class="docutils literal notranslate"><span class="pre">3.2</span></code>, <code class="docutils literal notranslate"><span class="pre">3.3</span></code>): Dense (<code class="docutils literal notranslate"><span class="pre">2B</span></code>, <code class="docutils literal notranslate"><span class="pre">8B</span></code>) and MoE (<code class="docutils literal notranslate"><span class="pre">3b-a800m</span></code>, <code class="docutils literal notranslate"><span class="pre">1b-a400m</span></code>) base and instruct checkpoints.
+<a class="reference external" href="https://huggingface.co/models?search=ibm-granite/granite-3">Hugging Face models</a></p></li>
+<li><p><strong>Granite 2.0, 1.x &amp; Granite Code</strong>: Earlier enterprise language checkpoints (Granite 2.0 added broader multilingual support and RAG readiness) alongside code models such as <code class="docutils literal notranslate"><span class="pre">granite-3b-code-base-2k</span></code> and <code class="docutils literal notranslate"><span class="pre">granite-8b-code-instruct-4k</span></code>.
+<a class="reference external" href="https://huggingface.co/models?search=ibm-granite/granite-code">Granite Code</a></p></li>
+</ul>
+</section>
+<section id="granite-switch-modular-models">
+<h2>2. Granite Switch Modular Models<a class="headerlink" href="#granite-switch-modular-models" title="Link to this heading">#</a></h2>
+<p><strong>Released:</strong> October 2026 (4.1 on October 14, 4.1.1 on October 27) | <strong>License:</strong> Apache 2.0</p>
+<p>Single-checkpoint modular enterprise models with built-in adapters that can be switched on per request, such as chat, <code class="docutils literal notranslate"><span class="pre">guardian-core</span></code> safety checks, and <code class="docutils literal notranslate"><span class="pre">decision</span></code> routing.</p>
+<ul class="simple">
+<li><p><strong>Granite Switch 4.1 / 4.1.1</strong>: Built on Granite 4.1 (<code class="docutils literal notranslate"><span class="pre">128K</span></code> context).
+<a class="reference external" href="https://huggingface.co/ibm-granite/granite-switch-4.1-8b">8B</a> |
+<a class="reference external" href="https://huggingface.co/ibm-granite/granite-switch-4.1-30b">30B</a> |
+<a class="reference external" href="https://huggingface.co/ibm-granite/granite-switch-4.1-30b-GGUF">30B GGUF</a></p></li>
+</ul>
+</section>
+<section id="granite-vision-document-ai-models">
+<h2>3. Granite Vision &amp; Document AI Models<a class="headerlink" href="#granite-vision-document-ai-models" title="Link to this heading">#</a></h2>
+<p>Understanding enterprise documents, tables, charts, forms, scanned pages, and visual inputs, plus structured document conversion.</p>
+<ul class="simple">
+<li><p><strong>Granite Vision</strong>: Vision-language models for document, chart, and image analysis (<code class="docutils literal notranslate"><span class="pre">granite-vision-4.1-4b</span></code>, <code class="docutils literal notranslate"><span class="pre">granite-4.0-3b-vision</span></code>, <code class="docutils literal notranslate"><span class="pre">Granite</span> <span class="pre">Vision</span> <span class="pre">3.2</span> <span class="pre">2B</span></code>, <code class="docutils literal notranslate"><span class="pre">granite-vision-3.1-2b-preview</span></code>).
+<a class="reference external" href="https://huggingface.co/models?search=ibm-granite/granite-vision">Hugging Face models</a></p></li>
+<li><p><strong>Granite Docling &amp; SmolDocling</strong>: Compact document conversion and multimodal document parsing.
+<a class="reference external" href="https://huggingface.co/ibm-granite/granite-docling-258M">granite-docling-258M</a></p></li>
+</ul>
+</section>
+<section id="granite-speech-models">
+<h2>4. Granite Speech Models<a class="headerlink" href="#granite-speech-models" title="Link to this heading">#</a></h2>
+<p>Low-latency speech transcription, translation, and edge speech processing across accents and noisy environments.</p>
+<ul class="simple">
+<li><p><strong>Granite Speech 5.0</strong> (<code class="docutils literal notranslate"><span class="pre">Turbo</span> <span class="pre">CTC</span></code> and <code class="docutils literal notranslate"><span class="pre">Turbo</span> <span class="pre">CTC</span> <span class="pre">NC</span></code>, released with Granite 4.2): Non-autoregressive ASR models that trade some accuracy for throughput.
+<a class="reference external" href="https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc">470m-turboctc</a> |
+<a class="reference external" href="https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc-nc">470m-turboctc-nc</a></p></li>
+<li><p><strong>Granite Speech 4.1 &amp; 4.0</strong>: Compact edge and enterprise speech models (<code class="docutils literal notranslate"><span class="pre">granite-speech-4.1-2b-nar</span></code>, <code class="docutils literal notranslate"><span class="pre">Granite</span> <span class="pre">4.0</span> <span class="pre">1B</span> <span class="pre">Speech</span></code>).
+<a class="reference external" href="https://huggingface.co/models?search=ibm-granite/granite-speech">Hugging Face models</a></p></li>
+</ul>
+</section>
+<section id="granite-guardian-safety-guardrail-models">
+<h2>5. Granite Guardian Safety &amp; Guardrail Models<a class="headerlink" href="#granite-guardian-safety-guardrail-models" title="Link to this heading">#</a></h2>
+<p>Harm detection, content moderation, risk filtering, and compliance guardrails for enterprise inputs and outputs.</p>
+<ul class="simple">
+<li><p><strong>Granite Guardian</strong>: Safety classification checkpoints across scales (<code class="docutils literal notranslate"><span class="pre">granite-guardian-4.1-8b</span></code>, <code class="docutils literal notranslate"><span class="pre">granite-guardian-3.3-8b</span></code>, <code class="docutils literal notranslate"><span class="pre">granite-guardian-3.2-5b</span></code>, <code class="docutils literal notranslate"><span class="pre">granite-guardian-3.2-3b-a800m</span></code>).
+<a class="reference external" href="https://huggingface.co/models?search=ibm-granite/granite-guardian">Hugging Face models</a></p></li>
+</ul>
+</section>
+<section id="granite-embedding-time-series-models">
+<h2>6. Granite Embedding &amp; Time Series Models<a class="headerlink" href="#granite-embedding-time-series-models" title="Link to this heading">#</a></h2>
+<p>Dense semantic embeddings for search, retrieval, and classification, and compact forecasting for enterprise numerical sequences.</p>
+<ul class="simple">
+<li><p><strong>Granite Embedding</strong>: English and multilingual embedding models (<code class="docutils literal notranslate"><span class="pre">granite-embedding-311m-multilingual-r2</span></code>, <code class="docutils literal notranslate"><span class="pre">granite-embedding-97m-multilingual-r2</span></code>, <code class="docutils literal notranslate"><span class="pre">granite-embedding-english-r2</span></code>, <code class="docutils literal notranslate"><span class="pre">granite-embedding-small-english-r2</span></code>), with <code class="docutils literal notranslate"><span class="pre">32K</span></code> context on multilingual R2.
+<a class="reference external" href="https://huggingface.co/models?search=ibm-granite/granite-embedding">Hugging Face models</a></p></li>
+<li><p><strong>Granite Time Series</strong>: Compact multivariate and timescale-flexible forecasting models that run efficiently even on laptops.
+<a class="reference external" href="https://github.com/ibm-granite/granite-tsfm">GitHub (granite-tsfm)</a></p></li>
+</ul>
+<hr class="docutils" />
+<div class="toctree-wrapper compound">
+</div>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../HuggingFace/index.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Hugging Face / BigScience</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="../Krutrim/index.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Krutrim (Ola)</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#overview">Overview</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#granite-language-reasoning-models">1. Granite Language &amp; Reasoning Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#granite-switch-modular-models">2. Granite Switch Modular Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#granite-vision-document-ai-models">3. Granite Vision &amp; Document AI Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#granite-speech-models">4. Granite Speech Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#granite-guardian-safety-guardrail-models">5. Granite Guardian Safety &amp; Guardrail Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#granite-embedding-time-series-models">6. Granite Embedding &amp; Time Series Models</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Sherullah Mohtat
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2024 Sherullah Mohtat.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="../../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+<!-- Google Tag Manager -->
+<script>
+  (function (w, d, s, l, i) {
+    w[l] = w[l] || [];
+    w[l].push({
+      "gtm.start": new Date().getTime(),
+      event: "gtm.js",
+    });
+    var f = d.getElementsByTagName(s)[0],
+      j = d.createElement(s),
+      dl = l != "dataLayer" ? "&l=" + l : "";
+    j.async = true;
+    j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+    f.parentNode.insertBefore(j, f);
+  })(
+    window,
+    document,
+    "script",
+    "dataLayer",
+    "GTM-P4GQM59"
+  );
+</script>
+<!-- End Google Tag Manager -->
+
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

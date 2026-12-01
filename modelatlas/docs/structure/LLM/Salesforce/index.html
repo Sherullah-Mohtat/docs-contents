@@ -1,0 +1,740 @@
+ 
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Salesforce &#8212; ModelAtlas</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="../../../../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=873836d9" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/style.css?v=d6ed2d86" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/plot_directive.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/custom.css?v=67d5fe8a" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/ad_style.css?v=34d129f9" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/navbar-scroll.css?v=4d5946c0" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/sidebar_design.css?v=d6312e27" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="../../../../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="../../../../_static/documentation_options.js?v=f9c1cefe"></script>
+    <script src="../../../../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../../../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../../_static/copybutton.js?v=f281be69"></script>
+    <script src="../../../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../../../../_static/design-tabs.js?v=f930bc37"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'docs/structure/LLM/Salesforce/index';</script>
+    <script src="../../../../_static/js/custom.js?v=6f0278c6"></script>
+    <script src="../../../../_static/js/navbar-scroll.js?v=cb524ae2"></script>
+    <link rel="icon" href="../../../../_static/sherullah.png"/>
+    <link rel="index" title="Index" href="../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../search.html" />
+    <link rel="next" title="Sarvam AI" href="../Sarvam-AI/index.html" />
+    <link rel="prev" title="Reka AI" href="../Reka-AI/index.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+<!-- Google Tag Manager (noscript) -->
+<noscript
+  ><iframe
+    src="https://www.googletagmanager.com/ns.html?id=GTM-P4GQM59"
+    height="0"
+    width="0"
+    style="display: none; visibility: hidden"
+  ></iframe
+></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<nav class="dask-nav container-fluid">
+  <ul>
+    <li class="logo">
+      <a href="https://docs.dask.org/">
+        <img
+          class="caption"
+          src="../../../../_static/images/dask-horizontal-white.svg"
+        />
+      </a>
+    </li>
+
+    <li>
+      <a href="https://docs.dask.org/">Dask</a>
+    </li>
+
+    <li>
+      <a href="https://distributed.dask.org/">Distributed</a>
+    </li>
+
+    <li>
+      <a href="https://ml.dask.org/">Dask ML</a>
+    </li>
+
+    <li>
+      <a href="https://examples.dask.org/">Examples</a>
+    </li>
+
+    <li>
+      <a href="https://docs.dask.org/en/latest/ecosystem.html">Ecosystem</a>
+    </li>
+
+    <li>
+      <a href="https://docs.dask.org/en/latest/support.html">Community</a>
+    </li>
+  </ul>
+</nav>
+
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="../../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+<nav class="dask-nav container-fluid navbar-scroll-wrap">
+
+  <!-- Left arrow -->
+  <button class="scroll-btn scroll-left" id="navLeft" aria-label="Scroll left">
+    &#10094;
+  </button>
+
+  <ul class="nav-scroll" id="nav-scroll">
+
+    <!-- Home = external site
+    <li>
+      <a href="" target="_blank" rel="noopener" class="nav-icon">
+        <img src="../../../../_static/images/logo/home48.png" alt="Home" />
+      </a>
+    </li>
+ -->
+    <!-- pathto inside repository project-->
+    <li class="">
+      <a href="../../../../index.html">ModelAtlas</a>
+    </li>
+  </ul>
+
+
+  <!-- Right arrow -->
+  <button class="scroll-btn scroll-right" id="navRight" aria-label="Scroll right">
+    &#10095;
+  </button>
+</nav>
+
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+
+<a class="navbar-brand logo" href="_static/images/dask-horizontal-white.svg">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">ModelAtlas</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Model Directory</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../index.html">Model Directory</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 has-children"><a class="reference internal" href="../01_AI/index.html">01.AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../AI21Labs/index.html">AI21 Labs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../AlephAlpha/index.html">Aleph Alpha</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Alibaba/index.html">Alibaba</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Allen-Institute-AI/index.html">Allen Institute for AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Apple/index.html">Apple</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../ArceeAI/index.html">Arcee AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Baidu/index.html">Baidu</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../BFL/index.html">Black Forest Labs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../ByteDance/index.html">ByteDance</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../CohereLabs/index.html">Cohere / Cohere Labs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Databricks/index.html">Databricks</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../DeepSeek/index.html">DeepSeek</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../EleutherAI/index.html">EleutherAI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../FishAudio/index.html">Fish Audio</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Genmo/index.html">Genmo</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../google/index.html">Google</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../HuggingFace/index.html">Hugging Face / BigScience</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../IBM/index.html">IBM</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Krutrim/index.html">Krutrim (Ola)</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Kyutai/index.html">Kyutai</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../LG-AI/index.html">LG AI Research</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Lightricks/index.html">Lightricks</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Liquid-AI/index.html">Liquid AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Meta/index.html">Meta</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Microsoft/index.html">Microsoft</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2"><a class="reference internal" href="../MiniMax/index.html">MiniMax</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Mistral-AI/index.html">Mistral AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Moonshot-AI/index.html">Moonshot AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Naver/index.html">Naver</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Nous-Research/index.html">Nous Research</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Nvidia/index.html">NVIDIA</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenAI/index.html">OpenAI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Pleias/index.html">Pleias</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Reka-AI/index.html">Reka AI</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">Salesforce</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Sarvam-AI/index.html">Sarvam AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../ServiceNow-BigCode/index.html">ServiceNow / BigCode</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../StabilityAI/index.html">Stability AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../StepFun/index.html">StepFun</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Suno/index.html">Suno</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Technology-Innovation-Institute/index.html">Technology Innovation Institute</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Tencent/index.html">Tencent</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Thinking-Machines-Lab/index.html">Thinking Machines Lab</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Together-AI/index.html">Together AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Upstage/index.html">Upstage</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../xAI/index.html">xAI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../ZhipuAI/index.html">Zhipu AI (Z.ai)</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Local AI Ecosystem</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../explanation/backend-engines/index.html">Backend Engines</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/backend-engines/ollama.html">Ollama</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/backend-engines/vllm.html">vLLM</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/backend-engines/lm-studio.html">LM Studio</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../explanation/graphical-frontends/index.html">Graphical Frontends</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/graphical-frontends/webui.html">Open WebUI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/graphical-frontends/librechat.html">LibreChat</a></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Salesforce</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#overview">Overview</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#xlam-large-action-agentic-tool-calling-models">1. xLAM Large Action &amp; Agentic Tool-Calling Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#gui-grounding-software-localization-agentic-reasoning-models">2. GUI Grounding, Software Localization &amp; Agentic Reasoning Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#blip-blip-2-instructblip-xgen-mm-blip-3-multimodal-foundation-series">3. BLIP, BLIP-2, InstructBLIP &amp; xGen-MM (BLIP-3) Multimodal Foundation Series</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#moirai-time-series-foundation-models">4. Moirai Time-Series Foundation Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#xgen-coda-diffusion-codegen-sfr-retrieval-rag-language-models">5. XGen, CoDA Diffusion, CodeGen &amp; SFR Retrieval/RAG Language Models</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="salesforce">
+<h1>Salesforce<a class="headerlink" href="#salesforce" title="Link to this heading">#</a></h1>
+<p>Open-weight models and tooling from Salesforce AI Research, listed by model family. Proprietary Agentforce models such as <code class="docutils literal notranslate"><span class="pre">xGen-Sales</span></code>, <code class="docutils literal notranslate"><span class="pre">xGen-Code</span></code>, and commercial <code class="docutils literal notranslate"><span class="pre">xLAM</span></code> endpoints are excluded.</p>
+<ul class="simple">
+<li><p>Hugging Face organization: <a class="reference external" href="https://huggingface.co/Salesforce">https://huggingface.co/Salesforce</a></p></li>
+<li><p>Hugging Face collections: <a class="reference external" href="https://huggingface.co/Salesforce/collections">https://huggingface.co/Salesforce/collections</a></p></li>
+<li><p>GitHub organization: <a class="github reference external" href="https://github.com/SalesforceAIResearch">SalesforceAIResearch</a> (and <a class="github reference external" href="https://github.com/salesforce">salesforce</a>)</p></li>
+</ul>
+<section id="overview">
+<h2>Overview<a class="headerlink" href="#overview" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<colgroup>
+<col style="width: 5.0%" />
+<col style="width: 30.0%" />
+<col style="width: 25.0%" />
+<col style="width: 40.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>#</p></th>
+<th class="head"><p>Series</p></th>
+<th class="head"><p>Released</p></th>
+<th class="head"><p>Focus</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1</p></td>
+<td><p>xLAM</p></td>
+<td><p>2024 - 2025</p></td>
+<td><p>Large Action Models for tool calling and agents</p></td>
+</tr>
+<tr class="row-odd"><td><p>2</p></td>
+<td><p>GUI, Localization &amp; Reasoning</p></td>
+<td><p>2025</p></td>
+<td><p>GUI grounding, issue localization, elastic reasoning</p></td>
+</tr>
+<tr class="row-even"><td><p>3</p></td>
+<td><p>BLIP Family</p></td>
+<td><p>2022 - 2025</p></td>
+<td><p>Vision-language understanding and unified generation</p></td>
+</tr>
+<tr class="row-odd"><td><p>4</p></td>
+<td><p>Moirai</p></td>
+<td><p>2024 - 2026</p></td>
+<td><p>Time-series foundation models</p></td>
+</tr>
+<tr class="row-even"><td><p>5</p></td>
+<td><p>XGen, CoDA, CodeGen &amp; SFR</p></td>
+<td><p>2022 - 2025</p></td>
+<td><p>Language, diffusion, code, and embedding models</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="xlam-large-action-agentic-tool-calling-models">
+<h2>1. xLAM Large Action &amp; Agentic Tool-Calling Models<a class="headerlink" href="#xlam-large-action-agentic-tool-calling-models" title="Link to this heading">#</a></h2>
+<p><strong>Released:</strong> 2024 - 2025 | <strong>License:</strong> CC BY-NC 4.0 |
+<a class="reference external" href="https://huggingface.co/collections/Salesforce/xlam-models">Hugging Face collection</a> |
+<a class="reference external" href="https://github.com/SalesforceAIResearch/xLAM">GitHub</a></p>
+<p>Open-weight Large Action Models (LAMs) for multi-turn agentic conversations, JSON function calling, and API execution.</p>
+<ul class="simple">
+<li><p><strong>xLAM-2 multi-turn function calling series</strong> (2025): <code class="docutils literal notranslate"><span class="pre">Llama-xLAM-2-70b-fc-r</span></code>, <code class="docutils literal notranslate"><span class="pre">xLAM-2-32b-fc-r</span></code>, <code class="docutils literal notranslate"><span class="pre">Llama-xLAM-2-8b-fc-r</span></code>, <code class="docutils literal notranslate"><span class="pre">xLAM-2-3b-fc-r</span></code>, and <code class="docutils literal notranslate"><span class="pre">xLAM-2-1b-fc-r</span></code>, each with <code class="docutils literal notranslate"><span class="pre">GGUF</span></code> builds for the smaller sizes.
+<a class="reference external" href="https://huggingface.co/models?search=Salesforce/xLAM-2">Hugging Face models</a></p></li>
+<li><p><strong>xLAM v1 &amp; v0.1 series</strong> (2024): <code class="docutils literal notranslate"><span class="pre">xLAM-8x22b-r</span></code> (<code class="docutils literal notranslate"><span class="pre">141B</span></code> MoE), <code class="docutils literal notranslate"><span class="pre">xLAM-8x7b-r</span></code> / <code class="docutils literal notranslate"><span class="pre">xLAM-v0.1-r</span></code> (<code class="docutils literal notranslate"><span class="pre">47B</span></code> MoE), <code class="docutils literal notranslate"><span class="pre">xLAM-7b-r</span></code> and <code class="docutils literal notranslate"><span class="pre">xLAM-7b-fc-r</span></code>, and <code class="docutils literal notranslate"><span class="pre">xLAM-1b-fc-r</span></code>, with <code class="docutils literal notranslate"><span class="pre">GGUF</span></code> builds.
+<a class="reference external" href="https://huggingface.co/models?search=Salesforce/xLAM">Hugging Face models</a></p></li>
+</ul>
+</section>
+<section id="gui-grounding-software-localization-agentic-reasoning-models">
+<h2>2. GUI Grounding, Software Localization &amp; Agentic Reasoning Models<a class="headerlink" href="#gui-grounding-software-localization-agentic-reasoning-models" title="Link to this heading">#</a></h2>
+<p><strong>Released:</strong> 2025</p>
+<p>Open-weight models for visual GUI element grounding, test-time scaling agents, software issue localization, and budget-controlled reasoning.</p>
+<ul class="simple">
+<li><p><strong>GTA1</strong> (<code class="docutils literal notranslate"><span class="pre">GTA1-32B</span></code>, <code class="docutils literal notranslate"><span class="pre">GTA1-7B</span></code>, <code class="docutils literal notranslate"><span class="pre">GTA1-7B-2507</span></code>): Vision-language GUI grounding and action agents trained with GRPO for OS and web navigation.
+<a class="reference external" href="https://huggingface.co/Salesforce/collections">Hugging Face collections</a></p></li>
+<li><p><strong>SweRank</strong> (<code class="docutils literal notranslate"><span class="pre">SweRankEmbed-Small</span></code> <code class="docutils literal notranslate"><span class="pre">0.1B</span></code>, <code class="docutils literal notranslate"><span class="pre">SweRankEmbed-Large</span></code> <code class="docutils literal notranslate"><span class="pre">7B</span></code>, <code class="docutils literal notranslate"><span class="pre">SweRankLLM-Small</span></code> <code class="docutils literal notranslate"><span class="pre">8B</span></code>, <code class="docutils literal notranslate"><span class="pre">SweRankLLM-Large</span></code> <code class="docutils literal notranslate"><span class="pre">33B</span></code>): Embedding retriever and LLM reranker framework for repository-level issue localization.
+<a class="reference external" href="https://huggingface.co/Salesforce/collections">Hugging Face collections</a></p></li>
+<li><p><strong>Elastic-Reasoning &amp; FARE evaluators</strong>: Chain-of-thought reasoning models with separate thinking and solution token budgets, and open multi-task LLM-as-a-judge evaluators.
+<a class="reference external" href="https://huggingface.co/collections/Salesforce/elastic-reasoning">Elastic-Reasoning collection</a> |
+<a class="reference external" href="https://huggingface.co/Salesforce/E1-Code-14B">E1-Code-14B</a> |
+<a class="reference external" href="https://huggingface.co/Salesforce/E1-AceReason-14B">E1-AceReason-14B</a> |
+<a class="reference external" href="https://huggingface.co/Salesforce/E1-Math-7B">E1-Math-7B</a> |
+<a class="reference external" href="https://huggingface.co/Salesforce/E1-Math-1.5B">E1-Math-1.5B</a></p></li>
+</ul>
+</section>
+<section id="blip-blip-2-instructblip-xgen-mm-blip-3-multimodal-foundation-series">
+<h2>3. BLIP, BLIP-2, InstructBLIP &amp; xGen-MM (BLIP-3) Multimodal Foundation Series<a class="headerlink" href="#blip-blip-2-instructblip-xgen-mm-blip-3-multimodal-foundation-series" title="Link to this heading">#</a></h2>
+<p><strong>Released:</strong> 2022 - 2025 | <a class="reference external" href="https://github.com/salesforce/BLIP">GitHub (BLIP)</a></p>
+<p>Open-source vision-language understanding, image captioning, visual QA, and unified image-text generation models.</p>
+<ul class="simple">
+<li><p><strong>BLIP-3o-NEXT &amp; BLIP-3o</strong> (<code class="docutils literal notranslate"><span class="pre">BLIP3o-NEXT-GRPO-Geneval-3B</span></code>, <code class="docutils literal notranslate"><span class="pre">BLIP3o-NEXT-GRPO-TexT-3B</span></code>, <code class="docutils literal notranslate"><span class="pre">BLIP3o-NEXT-edit-VAE</span></code>): Unified multimodal generation and image-editing models.
+<a class="reference external" href="https://huggingface.co/Salesforce/collections">Hugging Face collections</a></p></li>
+<li><p><strong>xGen-MM / BLIP-3</strong> (<code class="docutils literal notranslate"><span class="pre">xgen-mm-phi3-mini-instruct-r-v1.5</span></code> <code class="docutils literal notranslate"><span class="pre">4B</span></code>, <code class="docutils literal notranslate"><span class="pre">-interleave-r-v1.5</span></code>, <code class="docutils literal notranslate"><span class="pre">-dpo-r-v1.5</span></code>, <code class="docutils literal notranslate"><span class="pre">-base-r-v1.5</span></code>): Open-weight large multimodal models for single-image, multi-image interleaved, and DPO safety-aligned workflows.
+<a class="reference external" href="https://huggingface.co/models?search=Salesforce/xgen-mm">Hugging Face models</a></p></li>
+<li><p><strong>BLIP, BLIP-2 &amp; InstructBLIP families</strong>: <code class="docutils literal notranslate"><span class="pre">blip2-opt-2.7b</span></code>, <code class="docutils literal notranslate"><span class="pre">blip2-opt-6.7b</span></code> (plus <code class="docutils literal notranslate"><span class="pre">coco</span></code>), <code class="docutils literal notranslate"><span class="pre">blip2-flan-t5-xl</span></code> and <code class="docutils literal notranslate"><span class="pre">xxl</span></code> (<code class="docutils literal notranslate"><span class="pre">Q-Former</span></code> architecture), <code class="docutils literal notranslate"><span class="pre">InstructBLIP</span></code> checkpoints, and original <code class="docutils literal notranslate"><span class="pre">BLIP</span></code> captioning, ITM, and VQA models.
+<a class="reference external" href="https://huggingface.co/collections/Salesforce/blip2-models">BLIP2 collection</a> |
+<a class="reference external" href="https://huggingface.co/collections/Salesforce/blip-models">BLIP collection</a> |
+<a class="reference external" href="https://huggingface.co/collections/Salesforce/instructblip-models">InstructBLIP collection</a></p></li>
+</ul>
+</section>
+<section id="moirai-time-series-foundation-models">
+<h2>4. Moirai Time-Series Foundation Models<a class="headerlink" href="#moirai-time-series-foundation-models" title="Link to this heading">#</a></h2>
+<p><strong>Released:</strong> 2024 - 2026 | <strong>License:</strong> Apache 2.0 code (<code class="docutils literal notranslate"><span class="pre">uni2ts</span></code>), with model weights under CC BY-NC 4.0 for earlier versions |
+<a class="reference external" href="https://huggingface.co/collections/Salesforce/moirai-r-models">Collection</a> |
+<a class="reference external" href="https://github.com/SalesforceAIResearch/uni2ts">GitHub (uni2ts)</a></p>
+<p>Open-source universal zero-shot time-series forecasting transformers.</p>
+<ul class="simple">
+<li><p><strong>Moirai 2.0 &amp; Moirai-Agent</strong>: Decoder-only universal time-series forecasting transformer with missing-value patch embeddings, and a <code class="docutils literal notranslate"><span class="pre">3B</span></code> agentic forecasting model. Both were updated in January 2026. Moirai 2.0 ranks first by MASE on the GIFT-Eval leaderboard among models without test-data leakage.
+<a class="reference external" href="https://huggingface.co/Salesforce/moirai-2.0-R-small">moirai-2.0-R-small</a> |
+<a class="reference external" href="https://huggingface.co/Salesforce/moirai-agent">moirai-agent</a></p></li>
+<li><p><strong>Moirai-MoE &amp; Moirai 1.0 / 1.1 series</strong>: Masked-encoder universal time-series transformers supporting arbitrary frequencies and variates (Moirai-MoE <code class="docutils literal notranslate"><span class="pre">small</span></code> <code class="docutils literal notranslate"><span class="pre">0.1B</span></code> and <code class="docutils literal notranslate"><span class="pre">base</span></code> <code class="docutils literal notranslate"><span class="pre">0.9B</span></code>; Moirai 1.x <code class="docutils literal notranslate"><span class="pre">small</span></code> <code class="docutils literal notranslate"><span class="pre">13.8M</span></code>, <code class="docutils literal notranslate"><span class="pre">base</span></code> <code class="docutils literal notranslate"><span class="pre">91.4M</span></code>, <code class="docutils literal notranslate"><span class="pre">large</span></code> <code class="docutils literal notranslate"><span class="pre">0.3B</span></code>).
+<a class="reference external" href="https://huggingface.co/Salesforce/moirai-moe-1.0-R-small">moirai-moe-1.0-R-small</a> |
+<a class="reference external" href="https://huggingface.co/Salesforce/moirai-moe-1.0-R-base">moirai-moe-1.0-R-base</a> |
+<a class="reference external" href="https://huggingface.co/Salesforce/moirai-1.1-R-large">moirai-1.1-R-large</a></p></li>
+</ul>
+</section>
+<section id="xgen-coda-diffusion-codegen-sfr-retrieval-rag-language-models">
+<h2>5. XGen, CoDA Diffusion, CodeGen &amp; SFR Retrieval/RAG Language Models<a class="headerlink" href="#xgen-coda-diffusion-codegen-sfr-retrieval-rag-language-models" title="Link to this heading">#</a></h2>
+<p>Open-source foundation language models, diffusion text models, code generation checkpoints, and dense text embeddings.</p>
+<ul class="simple">
+<li><p><strong>CoDA diffusion language models</strong> (<code class="docutils literal notranslate"><span class="pre">CoDA-v0-Base</span></code> and <code class="docutils literal notranslate"><span class="pre">CoDA-v0-Instruct</span></code>, <code class="docutils literal notranslate"><span class="pre">2B</span></code>): Lightweight discrete diffusion-based language models.
+<a class="reference external" href="https://huggingface.co/Salesforce/collections">Hugging Face collections</a></p></li>
+<li><p><strong>XGen, SFR-RAG &amp; FinDAP</strong>: Long-context <code class="docutils literal notranslate"><span class="pre">7B</span></code> foundation models (<code class="docutils literal notranslate"><span class="pre">xgen-7b-8k-base</span></code>, <code class="docutils literal notranslate"><span class="pre">xgen-7b-8k-inst</span></code>, <code class="docutils literal notranslate"><span class="pre">xgen-7b-4k-base</span></code>), the contextually faithful <code class="docutils literal notranslate"><span class="pre">SFR-RAG-9B</span></code>, and finance-adapted models.
+<a class="reference external" href="https://huggingface.co/collections/Salesforce/findap">FinDAP collection</a> |
+<a class="reference external" href="https://huggingface.co/Salesforce/Llama-Fin-8b">Llama-Fin-8b</a></p></li>
+<li><p><strong>SFR-Embedding series</strong>: High-ranking MTEB and code-retrieval dense embedding models.
+<a class="reference external" href="https://huggingface.co/collections/Salesforce/sfr-embedding-models">Collection</a> |
+<a class="reference external" href="https://huggingface.co/Salesforce/SFR-Embedding-Mistral">SFR-Embedding-Mistral</a> |
+<a class="reference external" href="https://huggingface.co/Salesforce/SFR-Embedding-2_R">SFR-Embedding-2_R</a> |
+<a class="reference external" href="https://huggingface.co/Salesforce/SFR-Embedding-Code-400M_R">Code-400M_R</a> |
+<a class="reference external" href="https://huggingface.co/Salesforce/SFR-Embedding-Code-2B_R">Code-2B_R</a></p></li>
+<li><p><strong>CodeGen, CodeGen2 &amp; CodeGen2.5</strong> (<code class="docutils literal notranslate"><span class="pre">350M</span></code>, <code class="docutils literal notranslate"><span class="pre">1B</span></code>, <code class="docutils literal notranslate"><span class="pre">2B</span></code>, <code class="docutils literal notranslate"><span class="pre">3.7B</span></code>, <code class="docutils literal notranslate"><span class="pre">6B</span></code>, <code class="docutils literal notranslate"><span class="pre">7B</span></code>, <code class="docutils literal notranslate"><span class="pre">16B</span></code>; <code class="docutils literal notranslate"><span class="pre">mono</span></code>, <code class="docutils literal notranslate"><span class="pre">multi</span></code>, <code class="docutils literal notranslate"><span class="pre">nl</span></code>, <code class="docutils literal notranslate"><span class="pre">P</span></code>): Autoregressive code synthesis models (Apache 2.0 / BSD-3).
+<a class="reference external" href="https://github.com/salesforce/CodeGen">GitHub</a> |
+<a class="reference external" href="https://huggingface.co/models?search=Salesforce/codegen">Hugging Face models</a></p></li>
+</ul>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../Reka-AI/index.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Reka AI</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="../Sarvam-AI/index.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Sarvam AI</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#overview">Overview</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#xlam-large-action-agentic-tool-calling-models">1. xLAM Large Action &amp; Agentic Tool-Calling Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#gui-grounding-software-localization-agentic-reasoning-models">2. GUI Grounding, Software Localization &amp; Agentic Reasoning Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#blip-blip-2-instructblip-xgen-mm-blip-3-multimodal-foundation-series">3. BLIP, BLIP-2, InstructBLIP &amp; xGen-MM (BLIP-3) Multimodal Foundation Series</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#moirai-time-series-foundation-models">4. Moirai Time-Series Foundation Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#xgen-coda-diffusion-codegen-sfr-retrieval-rag-language-models">5. XGen, CoDA Diffusion, CodeGen &amp; SFR Retrieval/RAG Language Models</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Sherullah Mohtat
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2024 Sherullah Mohtat.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="../../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+<!-- Google Tag Manager -->
+<script>
+  (function (w, d, s, l, i) {
+    w[l] = w[l] || [];
+    w[l].push({
+      "gtm.start": new Date().getTime(),
+      event: "gtm.js",
+    });
+    var f = d.getElementsByTagName(s)[0],
+      j = d.createElement(s),
+      dl = l != "dataLayer" ? "&l=" + l : "";
+    j.async = true;
+    j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+    f.parentNode.insertBefore(j, f);
+  })(
+    window,
+    document,
+    "script",
+    "dataLayer",
+    "GTM-P4GQM59"
+  );
+</script>
+<!-- End Google Tag Manager -->
+
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

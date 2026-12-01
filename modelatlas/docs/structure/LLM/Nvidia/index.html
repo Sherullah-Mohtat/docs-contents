@@ -1,0 +1,760 @@
+ 
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>NVIDIA &#8212; ModelAtlas</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="../../../../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=873836d9" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/style.css?v=d6ed2d86" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/plot_directive.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/custom.css?v=67d5fe8a" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/ad_style.css?v=34d129f9" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/navbar-scroll.css?v=4d5946c0" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/css/sidebar_design.css?v=d6312e27" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="../../../../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="../../../../_static/documentation_options.js?v=f9c1cefe"></script>
+    <script src="../../../../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../../../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../../_static/copybutton.js?v=f281be69"></script>
+    <script src="../../../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../../../../_static/design-tabs.js?v=f930bc37"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'docs/structure/LLM/Nvidia/index';</script>
+    <script src="../../../../_static/js/custom.js?v=6f0278c6"></script>
+    <script src="../../../../_static/js/navbar-scroll.js?v=cb524ae2"></script>
+    <link rel="icon" href="../../../../_static/sherullah.png"/>
+    <link rel="index" title="Index" href="../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../search.html" />
+    <link rel="next" title="OpenAI" href="../OpenAI/index.html" />
+    <link rel="prev" title="Nous Research" href="../Nous-Research/index.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+<!-- Google Tag Manager (noscript) -->
+<noscript
+  ><iframe
+    src="https://www.googletagmanager.com/ns.html?id=GTM-P4GQM59"
+    height="0"
+    width="0"
+    style="display: none; visibility: hidden"
+  ></iframe
+></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<nav class="dask-nav container-fluid">
+  <ul>
+    <li class="logo">
+      <a href="https://docs.dask.org/">
+        <img
+          class="caption"
+          src="../../../../_static/images/dask-horizontal-white.svg"
+        />
+      </a>
+    </li>
+
+    <li>
+      <a href="https://docs.dask.org/">Dask</a>
+    </li>
+
+    <li>
+      <a href="https://distributed.dask.org/">Distributed</a>
+    </li>
+
+    <li>
+      <a href="https://ml.dask.org/">Dask ML</a>
+    </li>
+
+    <li>
+      <a href="https://examples.dask.org/">Examples</a>
+    </li>
+
+    <li>
+      <a href="https://docs.dask.org/en/latest/ecosystem.html">Ecosystem</a>
+    </li>
+
+    <li>
+      <a href="https://docs.dask.org/en/latest/support.html">Community</a>
+    </li>
+  </ul>
+</nav>
+
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="../../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+<nav class="dask-nav container-fluid navbar-scroll-wrap">
+
+  <!-- Left arrow -->
+  <button class="scroll-btn scroll-left" id="navLeft" aria-label="Scroll left">
+    &#10094;
+  </button>
+
+  <ul class="nav-scroll" id="nav-scroll">
+
+    <!-- Home = external site
+    <li>
+      <a href="" target="_blank" rel="noopener" class="nav-icon">
+        <img src="../../../../_static/images/logo/home48.png" alt="Home" />
+      </a>
+    </li>
+ -->
+    <!-- pathto inside repository project-->
+    <li class="">
+      <a href="../../../../index.html">ModelAtlas</a>
+    </li>
+  </ul>
+
+
+  <!-- Right arrow -->
+  <button class="scroll-btn scroll-right" id="navRight" aria-label="Scroll right">
+    &#10095;
+  </button>
+</nav>
+
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+
+<a class="navbar-brand logo" href="_static/images/dask-horizontal-white.svg">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">ModelAtlas</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Model Directory</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../index.html">Model Directory</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 has-children"><a class="reference internal" href="../01_AI/index.html">01.AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../AI21Labs/index.html">AI21 Labs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../AlephAlpha/index.html">Aleph Alpha</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Alibaba/index.html">Alibaba</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Allen-Institute-AI/index.html">Allen Institute for AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Apple/index.html">Apple</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../ArceeAI/index.html">Arcee AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Baidu/index.html">Baidu</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../BFL/index.html">Black Forest Labs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../ByteDance/index.html">ByteDance</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../CohereLabs/index.html">Cohere / Cohere Labs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Databricks/index.html">Databricks</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../DeepSeek/index.html">DeepSeek</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../EleutherAI/index.html">EleutherAI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../FishAudio/index.html">Fish Audio</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Genmo/index.html">Genmo</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../google/index.html">Google</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../HuggingFace/index.html">Hugging Face / BigScience</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../IBM/index.html">IBM</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Krutrim/index.html">Krutrim (Ola)</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Kyutai/index.html">Kyutai</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../LG-AI/index.html">LG AI Research</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Lightricks/index.html">Lightricks</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Liquid-AI/index.html">Liquid AI</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Meta/index.html">Meta</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Microsoft/index.html">Microsoft</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l2"><a class="reference internal" href="../MiniMax/index.html">MiniMax</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Mistral-AI/index.html">Mistral AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Moonshot-AI/index.html">Moonshot AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Naver/index.html">Naver</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Nous-Research/index.html">Nous Research</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">NVIDIA</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenAI/index.html">OpenAI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Pleias/index.html">Pleias</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Reka-AI/index.html">Reka AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Salesforce/index.html">Salesforce</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Sarvam-AI/index.html">Sarvam AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../ServiceNow-BigCode/index.html">ServiceNow / BigCode</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../StabilityAI/index.html">Stability AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../StepFun/index.html">StepFun</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Suno/index.html">Suno</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Technology-Innovation-Institute/index.html">Technology Innovation Institute</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Tencent/index.html">Tencent</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Thinking-Machines-Lab/index.html">Thinking Machines Lab</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Together-AI/index.html">Together AI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Upstage/index.html">Upstage</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../xAI/index.html">xAI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../ZhipuAI/index.html">Zhipu AI (Z.ai)</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Local AI Ecosystem</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../explanation/backend-engines/index.html">Backend Engines</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/backend-engines/ollama.html">Ollama</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/backend-engines/vllm.html">vLLM</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/backend-engines/lm-studio.html">LM Studio</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../explanation/graphical-frontends/index.html">Graphical Frontends</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/graphical-frontends/webui.html">Open WebUI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../explanation/graphical-frontends/librechat.html">LibreChat</a></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>NVIDIA</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#overview">Overview</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#nemotron-3-nemotron-3-5-agentic-foundation-reasoning-series">1. Nemotron 3 &amp; Nemotron 3.5 Agentic Foundation &amp; Reasoning Series</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#llama-nemotron-nemotron-4-mistral-nemo-minitron-foundation-families">2. Llama-Nemotron, Nemotron-4 &amp; Mistral-NeMo-Minitron Foundation Families</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#nemotron-multimodal-document-parsing-retrieval-safety-models">3. Nemotron Multimodal, Document Parsing, Retrieval &amp; Safety Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cosmos-physical-ai-world-foundation-models">4. Cosmos Physical AI &amp; World Foundation Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#speech-audio-conversational-voice-models">5. Speech, Audio &amp; Conversational Voice Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#domain-specific-scientific-genomics-healthcare-models">6. Domain-Specific Scientific, Genomics &amp; Healthcare Models</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="nvidia">
+<h1>NVIDIA<a class="headerlink" href="#nvidia" title="Link to this heading">#</a></h1>
+<p>Open-weight models, datasets, and tooling from NVIDIA, listed by model family. Proprietary API-only NIM and cloud services without public weights are excluded.</p>
+<ul class="simple">
+<li><p>Hugging Face organization: <a class="reference external" href="https://huggingface.co/nvidia">https://huggingface.co/nvidia</a></p></li>
+<li><p>Nemotron 3 collection: <a class="reference external" href="https://huggingface.co/collections/nvidia/nvidia-nemotron-v3">https://huggingface.co/collections/nvidia/nvidia-nemotron-v3</a></p></li>
+<li><p>Cosmos 3 collection: <a class="reference external" href="https://huggingface.co/collections/nvidia/cosmos3">https://huggingface.co/collections/nvidia/cosmos3</a></p></li>
+<li><p>GitHub (Nemotron): <a class="github reference external" href="https://github.com/NVIDIA-NeMo/Nemotron">NVIDIA-NeMo/Nemotron</a></p></li>
+</ul>
+<section id="overview">
+<h2>Overview<a class="headerlink" href="#overview" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<colgroup>
+<col style="width: 5.0%" />
+<col style="width: 30.0%" />
+<col style="width: 25.0%" />
+<col style="width: 40.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>#</p></th>
+<th class="head"><p>Series</p></th>
+<th class="head"><p>Released</p></th>
+<th class="head"><p>Focus</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1</p></td>
+<td><p>Nemotron 3 &amp; 3.5</p></td>
+<td><p>Dec 2025 - Oct 2026</p></td>
+<td><p>Open hybrid Mamba-Transformer MoE agentic models</p></td>
+</tr>
+<tr class="row-odd"><td><p>2</p></td>
+<td><p>Llama-Nemotron, Nemotron-4 &amp; Minitron</p></td>
+<td><p>2024 - 2025</p></td>
+<td><p>Reasoning, reward, and pruned foundation models</p></td>
+</tr>
+<tr class="row-even"><td><p>3</p></td>
+<td><p>Multimodal, Parsing, Retrieval &amp; Safety</p></td>
+<td><p>2024 - 2026</p></td>
+<td><p>Vision-language, document parsing, embeddings, guardrails</p></td>
+</tr>
+<tr class="row-odd"><td><p>4</p></td>
+<td><p>Cosmos Physical AI</p></td>
+<td><p>2025 - 2026</p></td>
+<td><p>World foundation models for robotics and driving</p></td>
+</tr>
+<tr class="row-even"><td><p>5</p></td>
+<td><p>Speech &amp; Audio</p></td>
+<td><p>2024 - 2026</p></td>
+<td><p>ASR, translation, TTS, conversational voice</p></td>
+</tr>
+<tr class="row-odd"><td><p>6</p></td>
+<td><p>Science, Genomics &amp; Healthcare</p></td>
+<td><p>Various</p></td>
+<td><p>BioNeMo, Clara, Earth-2</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="nemotron-3-nemotron-3-5-agentic-foundation-reasoning-series">
+<h2>1. Nemotron 3 &amp; Nemotron 3.5 Agentic Foundation &amp; Reasoning Series<a class="headerlink" href="#nemotron-3-nemotron-3-5-agentic-foundation-reasoning-series" title="Link to this heading">#</a></h2>
+<p><strong>Released:</strong> December 2025 - October 2026 |
+<a class="reference external" href="https://github.com/NVIDIA-NeMo/Nemotron">GitHub</a> |
+<a class="reference external" href="https://huggingface.co/collections/nvidia/nvidia-nemotron-v3">Collection</a></p>
+<p>Open-weight hybrid Mamba-Transformer MoE models with open training data and recipes for multi-agent workflows, configurable reasoning, coding, and up to <code class="docutils literal notranslate"><span class="pre">1M</span></code>-token context windows. Ultra and all Nemotron 3.5 models use OpenMDW-1.1. Nano and Super (Nemotron 3) use the NVIDIA Nemotron Open Model License.</p>
+<ul class="simple">
+<li><p><strong>Nemotron 3 Ultra</strong> (June 2026): <code class="docutils literal notranslate"><span class="pre">550B</span></code> total / <code class="docutils literal notranslate"><span class="pre">55B</span></code> active hybrid LatentMoE with MTP layers. Frontier model for long-running agents and complex reasoning. Pretrained natively in NVFP4.
+<a class="reference external" href="https://huggingface.co/collections/nvidia/nvidia-nemotron-v3">Hugging Face collection</a></p></li>
+<li><p><strong>Nemotron 3.5 Super VL &amp; Nemotron 3 Super</strong> (October 2026; March 2026): <code class="docutils literal notranslate"><span class="pre">120B</span></code> total / <code class="docutils literal notranslate"><span class="pre">12B</span></code> active hybrid MoE models. <code class="docutils literal notranslate"><span class="pre">3.5</span> <span class="pre">Super</span> <span class="pre">VL</span></code> is multimodal and distilled from Nemotron 3 Ultra.
+<a class="reference external" href="https://research.nvidia.com/labs/nemotron/Nemotron-3.5-Super-and-Lightning/">Technical report</a></p></li>
+<li><p><strong>Nemotron 3.5 Bolt</strong> (October 2026): <code class="docutils literal notranslate"><span class="pre">74B-A9B</span></code> multimodal MoE, with a 2-bit quantized <code class="docutils literal notranslate"><span class="pre">24GB</span></code> build for GeForce RTX-class GPUs and a <code class="docutils literal notranslate"><span class="pre">256K</span></code> context. A <code class="docutils literal notranslate"><span class="pre">Bolt</span> <span class="pre">E4B</span></code> (4GB) edge variant is also planned.
+<a class="reference external" href="https://huggingface.co/nvidia">Hugging Face organization</a></p></li>
+<li><p><strong>Nemotron 3.5 Lightning</strong> (August 11, 2026): <code class="docutils literal notranslate"><span class="pre">30B</span></code> total / <code class="docutils literal notranslate"><span class="pre">3B</span></code> active text-only hybrid MoE distilled from Nemotron 3 Super Base, with Multi-Token Prediction (<code class="docutils literal notranslate"><span class="pre">MTP</span></code>) speculative decoding and <code class="docutils literal notranslate"><span class="pre">1M</span></code> context. Base, BF16, NVFP4, and drafter checkpoints.
+<a class="reference external" href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16">BF16</a> |
+<a class="reference external" href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4">NVFP4</a></p></li>
+<li><p><strong>Nemotron 3 Nano &amp; Nano Omni</strong> (<code class="docutils literal notranslate"><span class="pre">30B-A3B</span></code>; December 15, 2025 and April 2026): Compact agentic model and multimodal omni model (<code class="docutils literal notranslate"><span class="pre">256K</span></code> context on Nano Omni).
+<a class="reference external" href="https://huggingface.co/models?search=nvidia/NVIDIA-Nemotron-3-Nano">Hugging Face models</a></p></li>
+<li><p><strong>Nemotron-Labs experimental &amp; diffusion checkpoints</strong> (2026): <code class="docutils literal notranslate"><span class="pre">Nemotron-Labs-Sigma-8B-instruct</span></code> and <code class="docutils literal notranslate"><span class="pre">Nemotron-Labs-Sigma-distill-8B-nfe16</span></code> (few-step diffusion language models), <code class="docutils literal notranslate"><span class="pre">Nemotron-Labs-Dory1.0-4B</span></code> (<code class="docutils literal notranslate"><span class="pre">BF16</span></code> and <code class="docutils literal notranslate"><span class="pre">MXFP8</span></code>), and <code class="docutils literal notranslate"><span class="pre">Nemotron-Labs-Image-30B-A3B</span></code>.
+<a class="reference external" href="https://huggingface.co/nvidia">Hugging Face organization</a></p></li>
+</ul>
+</section>
+<section id="llama-nemotron-nemotron-4-mistral-nemo-minitron-foundation-families">
+<h2>2. Llama-Nemotron, Nemotron-4 &amp; Mistral-NeMo-Minitron Foundation Families<a class="headerlink" href="#llama-nemotron-nemotron-4-mistral-nemo-minitron-foundation-families" title="Link to this heading">#</a></h2>
+<p><strong>Released:</strong> 2024 - 2025</p>
+<p>Open-weight reasoning, post-trained, and neural-architecture-search pruned models across Llama, Nemotron, and Mistral backbones.</p>
+<ul class="simple">
+<li><p><strong>Llama-Nemotron reasoning series</strong> (2025): <code class="docutils literal notranslate"><span class="pre">Llama-3_1-Nemotron-Ultra-253B-v1</span></code>, <code class="docutils literal notranslate"><span class="pre">Llama-3_3-Nemotron-Super-49B-v1</span></code> / <code class="docutils literal notranslate"><span class="pre">v1.5</span></code>, and <code class="docutils literal notranslate"><span class="pre">Llama-3_1-Nemotron-Nano-8B-v1</span></code> / <code class="docutils literal notranslate"><span class="pre">Nano-4B-v1.1</span></code>. Distilled and RL-aligned reasoning models with toggleable thinking.
+<a class="reference external" href="https://huggingface.co/models?search=nvidia/Llama-3_1-Nemotron">Hugging Face models</a></p></li>
+<li><p><strong>Llama-3.1-Nemotron-70B-Instruct &amp; reward models</strong>: RLHF-aligned <code class="docutils literal notranslate"><span class="pre">70B</span></code> instruction model with <code class="docutils literal notranslate"><span class="pre">Llama-3.1-Nemotron-70B-Reward</span></code>.
+<a class="reference external" href="https://huggingface.co/models?search=nvidia/Llama-3.1-Nemotron-70B">Hugging Face models</a></p></li>
+<li><p><strong>Nemotron-4</strong> (<code class="docutils literal notranslate"><span class="pre">340B</span></code> Base, Instruct, Reward; <code class="docutils literal notranslate"><span class="pre">Nemotron-4-15B</span></code>): <code class="docutils literal notranslate"><span class="pre">340B</span></code> dense foundation, instruct, and reward pipeline for synthetic data generation.
+<a class="reference external" href="https://huggingface.co/models?search=nvidia/Nemotron-4">Hugging Face models</a></p></li>
+<li><p><strong>Minitron &amp; Nemotron-H</strong> (<code class="docutils literal notranslate"><span class="pre">Mistral-NeMo-Minitron-8B</span></code>, <code class="docutils literal notranslate"><span class="pre">Nemotron-H-8B</span></code> / <code class="docutils literal notranslate"><span class="pre">47B</span></code> / <code class="docutils literal notranslate"><span class="pre">56B</span></code>, <code class="docutils literal notranslate"><span class="pre">Hymba-1.5B</span></code>): Pruned and distilled dense models and hybrid Mamba-Attention architectures.
+<a class="reference external" href="https://huggingface.co/models?search=nvidia/Nemotron-H">Hugging Face models</a></p></li>
+</ul>
+</section>
+<section id="nemotron-multimodal-document-parsing-retrieval-safety-models">
+<h2>3. Nemotron Multimodal, Document Parsing, Retrieval &amp; Safety Models<a class="headerlink" href="#nemotron-multimodal-document-parsing-retrieval-safety-models" title="Link to this heading">#</a></h2>
+<p>Open-weight models for vision-language understanding, document OCR and parsing, semantic embeddings, reranking, and content guardrails.</p>
+<ul class="simple">
+<li><p><strong>Vision-language &amp; document intelligence</strong>: <code class="docutils literal notranslate"><span class="pre">Nemotron-3.5-Parse</span></code> (October 2026 document/PDF/table parser), <code class="docutils literal notranslate"><span class="pre">Llama-3.1-Nemotron-Nano-VL-8B-V1</span></code>, <code class="docutils literal notranslate"><span class="pre">NVLM-D-72B</span></code>, <code class="docutils literal notranslate"><span class="pre">Nemotron-Parse</span></code>, <code class="docutils literal notranslate"><span class="pre">Eagle-2.5</span></code> VLMs, and <code class="docutils literal notranslate"><span class="pre">Radio</span></code> / <code class="docutils literal notranslate"><span class="pre">C-RADIO</span></code> vision foundation encoders.
+<a class="reference external" href="https://huggingface.co/models?search=nvidia/Nemotron-Parse">Hugging Face models</a></p></li>
+<li><p><strong>Retrieval (embeddings &amp; rerankers)</strong>: <code class="docutils literal notranslate"><span class="pre">Nemotron-3-Embed-8B-BF16</span></code> and <code class="docutils literal notranslate"><span class="pre">1B-BF16</span></code> (July 2026), <code class="docutils literal notranslate"><span class="pre">Llama-NV-Embed-Reasoning-3B</span></code> (March 2026), <code class="docutils literal notranslate"><span class="pre">llama-embed-nemotron-8b</span></code>, <code class="docutils literal notranslate"><span class="pre">NV-Embed-v1</span></code> / <code class="docutils literal notranslate"><span class="pre">v2</span></code>, <code class="docutils literal notranslate"><span class="pre">nv-embedqa-e5-v5</span></code>, and <code class="docutils literal notranslate"><span class="pre">llama-3.2-nv-rerankqa-1b-v2</span></code>.
+<a class="reference external" href="https://huggingface.co/models?search=nvidia/NV-Embed">Hugging Face models</a></p></li>
+<li><p><strong>Content safety &amp; guardrails</strong>: <code class="docutils literal notranslate"><span class="pre">Nemotron-3.5-Content-Safety</span></code> (<code class="docutils literal notranslate"><span class="pre">4B</span></code> multimodal, multilingual moderator, June 2026), <code class="docutils literal notranslate"><span class="pre">Nemotron</span> <span class="pre">Content</span> <span class="pre">Safety</span> <span class="pre">Reasoning</span> <span class="pre">4B</span></code>, and <code class="docutils literal notranslate"><span class="pre">Llama-3.1-Nemotron-Safety-Guard-8B-v3</span></code>.
+<a class="reference external" href="https://huggingface.co/models?search=nvidia/Nemotron-Content-Safety">Hugging Face models</a></p></li>
+</ul>
+</section>
+<section id="cosmos-physical-ai-world-foundation-models">
+<h2>4. Cosmos Physical AI &amp; World Foundation Models<a class="headerlink" href="#cosmos-physical-ai-world-foundation-models" title="Link to this heading">#</a></h2>
+<p><strong>Released:</strong> 2025 - 2026 | <strong>License:</strong> NVIDIA Open Model License |
+<a class="reference external" href="https://huggingface.co/collections/nvidia/cosmos3">Cosmos 3 collection</a></p>
+<p>Open-weight world foundation models (WFMs) and video tokenizers trained on millions of hours of robotics, driving, and industrial video for physics-aware simulation and synthetic data generation.</p>
+<ul class="simple">
+<li><p><strong>Cosmos 3 omni-models</strong> (May 31, 2026): Mixture-of-Transformers with a reasoner and a generator, covering reasoning, world generation, and action generation. <code class="docutils literal notranslate"><span class="pre">Cosmos</span> <span class="pre">3</span> <span class="pre">Super</span></code> (<code class="docutils literal notranslate"><span class="pre">64B</span></code>: <code class="docutils literal notranslate"><span class="pre">32B</span></code> reasoner + <code class="docutils literal notranslate"><span class="pre">32B</span></code> generator), <code class="docutils literal notranslate"><span class="pre">Cosmos</span> <span class="pre">3</span> <span class="pre">Nano</span></code> (<code class="docutils literal notranslate"><span class="pre">16B</span></code>: <code class="docutils literal notranslate"><span class="pre">8B</span></code> + <code class="docutils literal notranslate"><span class="pre">8B</span></code>), and <code class="docutils literal notranslate"><span class="pre">Cosmos</span> <span class="pre">3</span> <span class="pre">Edge</span></code> (<code class="docutils literal notranslate"><span class="pre">4B</span></code>: <code class="docutils literal notranslate"><span class="pre">2B</span></code> + <code class="docutils literal notranslate"><span class="pre">2B</span></code>, added after launch).
+<a class="reference external" href="https://huggingface.co/collections/nvidia/cosmos3">Hugging Face collection</a></p></li>
+<li><p><strong>Cosmos-Predict1 &amp; Cosmos-Predict2</strong> (<code class="docutils literal notranslate"><span class="pre">7B</span></code> and <code class="docutils literal notranslate"><span class="pre">14B</span></code> Diffusion; <code class="docutils literal notranslate"><span class="pre">4B</span></code> and <code class="docutils literal notranslate"><span class="pre">12B</span></code> Autoregressive): World prediction models generating physics-consistent video from text, image, or video prompts.
+<a class="reference external" href="https://huggingface.co/models?search=nvidia/Cosmos-Predict">Hugging Face models</a></p></li>
+<li><p><strong>Cosmos-Transfer1</strong> (<code class="docutils literal notranslate"><span class="pre">7B</span></code>): Controllable world-to-world transfer conditioned on depth, segmentation, edge, LiDAR, and HDMap inputs.
+<a class="reference external" href="https://huggingface.co/models?search=nvidia/Cosmos-Transfer">Hugging Face models</a></p></li>
+<li><p><strong>Cosmos-Reason1</strong> (<code class="docutils literal notranslate"><span class="pre">7B</span></code>): Physical common-sense and embodied spatiotemporal reasoning VLM.
+<a class="reference external" href="https://huggingface.co/models?search=nvidia/Cosmos-Reason">Hugging Face models</a></p></li>
+<li><p><strong>Cosmos Tokenizers</strong> (<code class="docutils literal notranslate"><span class="pre">CV4x8x8</span></code>, <code class="docutils literal notranslate"><span class="pre">CV8x8x8</span></code>, <code class="docutils literal notranslate"><span class="pre">DV4x8x8</span></code>, <code class="docutils literal notranslate"><span class="pre">DV8x16x16</span></code>, <code class="docutils literal notranslate"><span class="pre">CI</span></code>, <code class="docutils literal notranslate"><span class="pre">DI</span></code>): Continuous and discrete causal image and video tokenizers.
+<a class="reference external" href="https://huggingface.co/models?search=nvidia/Cosmos-Tokenizer">Hugging Face models</a></p></li>
+</ul>
+</section>
+<section id="speech-audio-conversational-voice-models">
+<h2>5. Speech, Audio &amp; Conversational Voice Models<a class="headerlink" href="#speech-audio-conversational-voice-models" title="Link to this heading">#</a></h2>
+<p>Open-weight ASR, multilingual speech translation, text-to-speech, and full-duplex voice models (primarily <code class="docutils literal notranslate"><span class="pre">CC-BY</span> <span class="pre">4.0</span></code>).</p>
+<ul class="simple">
+<li><p><strong>Nemotron Speech &amp; PersonaPlex</strong> (2026): <code class="docutils literal notranslate"><span class="pre">Nemotron</span> <span class="pre">3.5</span> <span class="pre">Transcribe</span></code> (<code class="docutils literal notranslate"><span class="pre">34B</span></code> ASR, October 2026) and <code class="docutils literal notranslate"><span class="pre">PersonaPlex</span> <span class="pre">7B</span></code> (full-duplex conversational voice, January 2026).
+<a class="reference external" href="https://huggingface.co/models?search=nvidia/personaplex">Hugging Face models</a></p></li>
+<li><p><strong>Parakeet ASR series</strong>: <code class="docutils literal notranslate"><span class="pre">Parakeet</span> <span class="pre">TDT</span> <span class="pre">0.6B</span> <span class="pre">v3</span></code> and <code class="docutils literal notranslate"><span class="pre">v2</span></code>, <code class="docutils literal notranslate"><span class="pre">TDT</span> <span class="pre">1.1B</span></code>, <code class="docutils literal notranslate"><span class="pre">CTC</span> <span class="pre">1.1B</span></code> and <code class="docutils literal notranslate"><span class="pre">0.6B</span></code>, <code class="docutils literal notranslate"><span class="pre">RNNT</span> <span class="pre">1.1B</span></code> and <code class="docutils literal notranslate"><span class="pre">0.6B</span></code>, and <code class="docutils literal notranslate"><span class="pre">TDT-CTC</span> <span class="pre">110M</span></code>.
+<a class="reference external" href="https://huggingface.co/models?search=nvidia/parakeet">Hugging Face models</a></p></li>
+<li><p><strong>Canary multilingual ASR &amp; translation</strong>: <code class="docutils literal notranslate"><span class="pre">Canary-Qwen</span> <span class="pre">2.5B</span></code>, <code class="docutils literal notranslate"><span class="pre">Canary</span> <span class="pre">1B</span> <span class="pre">v2</span></code>, <code class="docutils literal notranslate"><span class="pre">Canary</span> <span class="pre">1B</span> <span class="pre">Flash</span></code>, <code class="docutils literal notranslate"><span class="pre">Canary</span> <span class="pre">180M</span> <span class="pre">Flash</span></code>, and <code class="docutils literal notranslate"><span class="pre">Canary</span> <span class="pre">1B</span></code>.
+<a class="reference external" href="https://huggingface.co/models?search=nvidia/canary">Hugging Face models</a></p></li>
+<li><p><strong>FastConformer, QuartzNet, Citrinet, SpeakerNet &amp; TitaNet</strong>: NeMo acoustic, speaker verification, diarization, and TTS (<code class="docutils literal notranslate"><span class="pre">FastPitch</span></code>, <code class="docutils literal notranslate"><span class="pre">HiFi-GAN</span></code>, <code class="docutils literal notranslate"><span class="pre">Magpie-TTS</span></code>) checkpoints.
+<a class="reference external" href="https://github.com/NVIDIA/NeMo">NeMo GitHub</a></p></li>
+</ul>
+</section>
+<section id="domain-specific-scientific-genomics-healthcare-models">
+<h2>6. Domain-Specific Scientific, Genomics &amp; Healthcare Models<a class="headerlink" href="#domain-specific-scientific-genomics-healthcare-models" title="Link to this heading">#</a></h2>
+<p>Open-weight foundation models for drug discovery, genomics, medical imaging, and climate simulation.</p>
+<ul class="simple">
+<li><p><strong>BioNeMo &amp; genomics</strong>: <code class="docutils literal notranslate"><span class="pre">Evo</span> <span class="pre">2</span></code> (<code class="docutils literal notranslate"><span class="pre">7B</span></code> and <code class="docutils literal notranslate"><span class="pre">40B</span></code>), <code class="docutils literal notranslate"><span class="pre">ESM2</span></code>, <code class="docutils literal notranslate"><span class="pre">Geneformer</span></code>, <code class="docutils literal notranslate"><span class="pre">GenSLM</span></code>, <code class="docutils literal notranslate"><span class="pre">DiffDock</span></code>, <code class="docutils literal notranslate"><span class="pre">MolMIM</span></code>, <code class="docutils literal notranslate"><span class="pre">ProteinMPNN</span></code>, and <code class="docutils literal notranslate"><span class="pre">EquiDock</span></code>.
+<a class="reference external" href="https://github.com/NVIDIA/bionemo-framework">BioNeMo GitHub</a></p></li>
+<li><p><strong>Clara medical imaging &amp; healthcare</strong>: <code class="docutils literal notranslate"><span class="pre">VISTA-3D</span></code>, <code class="docutils literal notranslate"><span class="pre">MAISI</span></code>, and the <code class="docutils literal notranslate"><span class="pre">MONAI</span></code> Model Zoo for 3D segmentation and synthetic CT generation.
+<a class="reference external" href="https://github.com/Project-MONAI">MONAI</a></p></li>
+<li><p><strong>Earth-2 weather &amp; climate</strong>: <code class="docutils literal notranslate"><span class="pre">FourCastNet</span></code>, <code class="docutils literal notranslate"><span class="pre">CorrDiff</span></code>, and <code class="docutils literal notranslate"><span class="pre">StormCast</span></code> for kilometer-scale atmospheric forecasting and generative downscaling.
+<a class="reference external" href="https://github.com/NVIDIA/earth2studio">Earth2Studio</a></p></li>
+</ul>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../Nous-Research/index.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Nous Research</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="../OpenAI/index.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">OpenAI</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#overview">Overview</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#nemotron-3-nemotron-3-5-agentic-foundation-reasoning-series">1. Nemotron 3 &amp; Nemotron 3.5 Agentic Foundation &amp; Reasoning Series</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#llama-nemotron-nemotron-4-mistral-nemo-minitron-foundation-families">2. Llama-Nemotron, Nemotron-4 &amp; Mistral-NeMo-Minitron Foundation Families</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#nemotron-multimodal-document-parsing-retrieval-safety-models">3. Nemotron Multimodal, Document Parsing, Retrieval &amp; Safety Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cosmos-physical-ai-world-foundation-models">4. Cosmos Physical AI &amp; World Foundation Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#speech-audio-conversational-voice-models">5. Speech, Audio &amp; Conversational Voice Models</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#domain-specific-scientific-genomics-healthcare-models">6. Domain-Specific Scientific, Genomics &amp; Healthcare Models</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Sherullah Mohtat
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2024 Sherullah Mohtat.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="../../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+<!-- Google Tag Manager -->
+<script>
+  (function (w, d, s, l, i) {
+    w[l] = w[l] || [];
+    w[l].push({
+      "gtm.start": new Date().getTime(),
+      event: "gtm.js",
+    });
+    var f = d.getElementsByTagName(s)[0],
+      j = d.createElement(s),
+      dl = l != "dataLayer" ? "&l=" + l : "";
+    j.async = true;
+    j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+    f.parentNode.insertBefore(j, f);
+  })(
+    window,
+    document,
+    "script",
+    "dataLayer",
+    "GTM-P4GQM59"
+  );
+</script>
+<!-- End Google Tag Manager -->
+
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

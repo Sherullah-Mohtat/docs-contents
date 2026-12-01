@@ -1,5 +1,6 @@
-# postgresql-contents
-PostgreSQL tutorials, guides, queries, and best practices for sherullah.com
+# docs-contents
+
+A collection of technical guides, tutorials, and reference notes across programming tools and frameworks (including PostgreSQL and Django) for sherullah.com.
 
 ## 📥 Clone This Repository
 

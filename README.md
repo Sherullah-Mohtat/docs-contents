@@ -7,4 +7,4 @@ You can clone this repository to your local machine using Git.
 
 ### Using HTTPS
 ```bash
-git clone https://github.com/Sherullah-Mohtat/postgresql-contents.git
+git clone https://github.com/Sherullah-Mohtat/docs-contents.git

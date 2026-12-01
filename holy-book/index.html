@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quran Number Navigator</title>
+
+  <!-- Browser Tab Icon & iPhone Home Screen Icon -->
+  <link rel="icon" type="image/png" href="sherullah.png">
+  <link rel="apple-touch-icon" href="sherullah.png">
+
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --primary: #0f766e;
+      --primary-hover: #115e59;
+      --active-bg: #ccfbf1;
+      --radius: 8px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      padding: 16px;
+      line-height: 1.5;
+    }
+
+    .app {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    }
+
+    .panel-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .panel-title {
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+    }
+
+    .surah-name {
+      font-family: "Amiri", "Noto Naskh Arabic", "Geeza Pro", "Traditional Arabic", "Segoe UI", serif;
+      font-size: 1.1em;
+      font-weight: inherit;
+      color: inherit;
+      text-transform: none;
+      letter-spacing: 0;
+      margin-inline-start: 4px;
+    }
+
+    .panel-badge {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--primary);
+      background: var(--active-bg);
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+
+    /* Responsive Number Grids */
+    .number-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(46px, 1fr));
+      gap: 8px;
+      max-height: 220px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+
+    .verse-grid {
+      max-height: 260px;
+    }
+
+    /* Button Styling */
+    .num-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 40px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.95rem;
+      font-weight: 600;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      user-select: none;
+    }
+
+    .num-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: #f0fdfa;
+    }
+
+    .num-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    /* Embed Panel Styling */
+    .embed-panel {
+      display: none;
+    }
+
+    .embed-panel.visible {
+      display: block;
+    }
+
+    #embed-container {
+      width: 100%;
+      min-height: 220px;
+    }
+
+    /* Custom Scrollbar */
+    .number-grid::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    .number-grid::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 3px;
+    }
+
+    @media (min-width: 768px) {
+      .top-row {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="app">
+    <div class="top-row">
+      <!-- 1. JUZ HIERARCHY -->
+      <section class="panel" aria-label="Juz Selection">
+        <div class="panel-header">
+          <span class="panel-title">Juz</span>
+          <span class="panel-badge" id="juz-indicator">All (1–30)</span>
+        </div>
+        <div class="number-grid" id="juz-grid"></div>
+      </section>
+
+      <!-- 2. SURAH HIERARCHY -->
+      <section class="panel" aria-label="Surah Selection">
+        <div class="panel-header">
+          <span class="panel-title">Surah <span class="surah-name" id="surah-name" dir="rtl"
+              lang="ar">(الفاتحة)</span></span>
+          <span class="panel-badge" id="surah-indicator">1</span>
+        </div>
+        <div class="number-grid" id="surah-grid"></div>
+      </section>
+    </div>
+
+    <!-- 3. VERSE HIERARCHY -->
+    <section class="panel" aria-label="Verse Selection">
+      <div class="panel-header">
+        <span class="panel-title">Verse</span>
+        <span class="panel-badge" id="verse-indicator">1 : 1–7</span>
+      </div>
+      <div class="number-grid verse-grid" id="verse-grid"></div>
+    </section>
+
+    <!-- 4. EMBEDDED VERSE PANEL -->
+    <section class="panel embed-panel" id="embed-panel" aria-label="Verse Display">
+      <div class="panel-header">
+        <span class="panel-title">Ayah</span>
+        <span class="panel-badge" id="embed-indicator">1 : 1</span>
+      </div>
+      <div id="embed-container"></div>
+    </section>
+  </main>
+
+  <script defer src="https://quran.com/widget/embed-widget.v1.js"></script>
+
+  <script>
+    const SURAH_VERSES = [
+      7, 286, 200, 176, 120, 165, 206, 75, 129, 109,
+      123, 111, 43, 52, 99, 128, 111, 110, 98, 135,
+      112, 78, 118, 64, 77, 227, 93, 88, 69, 60,
+      34, 30, 73, 54, 45, 83, 182, 88, 75, 85,
+      54, 53, 89, 59, 37, 35, 38, 29, 18, 45,
+      60, 49, 62, 55, 78, 96, 29, 22, 24, 13,
+      14, 11, 11, 18, 12, 12, 30, 52, 52, 44,
+      28, 28, 20, 56, 40, 31, 50, 40, 46, 42,
+      29, 19, 36, 25, 22, 17, 19, 26, 30, 20,
+      15, 21, 11, 8, 8, 19, 5, 8, 8, 11,
+      11, 8, 3, 9, 5, 4, 7, 3, 6, 3,
+      5, 4, 5, 6
+    ];
+
+    const SURAH_NAMES_AR = [
+      "الفاتحة", "البقرة", "آل عمران", "النساء", "المائدة",
+      "الأنعام", "الأعراف", "الأنفال", "التوبة", "يونس",
+      "هود", "يوسف", "الرعد", "إبراهيم", "الحجر",
+      "النحل", "الإسراء", "الكهف", "مريم", "طه",
+      "الأنبياء", "الحج", "المؤمنون", "النور", "الفرقان",
+      "الشعراء", "النمل", "القصص", "العنكبوت", "الروم",
+      "لقمان", "السجدة", "الأحزاب", "سبأ", "فاطر",
+      "يس", "الصافات", "ص", "الزمر", "غافر",
+      "فصلت", "الشورى", "الزخرف", "الدخان", "الجاثية",
+      "الأحقاف", "محمد", "الفتح", "الحجرات", "ق",
+      "الذاريات", "الطور", "النجم", "القمر", "الرحمن",
+      "الواقعة", "الحديد", "المجادلة", "الحشر", "الممتحنة",
+      "الصف", "الجمعة", "المنافقون", "التغابن", "الطلاق",
+      "التحريم", "الملك", "القلم", "الحاقة", "المعارج",
+      "نوح", "الجن", "المزمل", "المدثر", "القيامة",
+      "الإنسان", "المرسلات", "النبأ", "النازعات", "عبس",
+      "التكوير", "الانفطار", "المطففين", "الانشقاق", "البروج",
+      "الطارق", "الأعلى", "الغاشية", "الفجر", "البلد",
+      "الشمس", "الليل", "الضحى", "الشرح", "التين",
+      "العلق", "القدر", "البينة", "الزلزلة", "العاديات",
+      "القارعة", "التكاثر", "العصر", "الهمزة", "الفيل",
+      "قريش", "الماعون", "الكوثر", "الكافرون", "النصر",
+      "المسد", "الإخلاص", "الفلق", "الناس"
+    ];
+
+    const JUZ_BOUNDARIES = [
+      [1, 1, 2, 141], [2, 142, 2, 252], [2, 253, 3, 92],
+      [3, 93, 4, 23], [4, 24, 4, 147], [4, 148, 5, 81],
+      [5, 82, 6, 110], [6, 111, 7, 87], [7, 88, 8, 40],
+      [8, 41, 9, 92], [9, 93, 11, 5], [11, 6, 12, 52],
+      [12, 53, 14, 52], [15, 1, 16, 128], [17, 1, 18, 74],
+      [18, 75, 20, 135], [21, 1, 22, 78], [23, 1, 25, 20],
+      [25, 21, 27, 55], [27, 56, 29, 45], [29, 46, 33, 30],
+      [33, 31, 36, 27], [36, 28, 39, 31], [39, 32, 41, 46],
+      [41, 47, 45, 37], [46, 1, 51, 30], [51, 31, 57, 29],
+      [58, 1, 66, 12], [67, 1, 77, 50], [78, 1, 114, 6]
+    ];
+
+    let selectedJuz = null;
+    let selectedSurah = 1;
+    let selectedVerse = null;
+
+    const juzGrid = document.getElementById("juz-grid");
+    const surahGrid = document.getElementById("surah-grid");
+    const verseGrid = document.getElementById("verse-grid");
+    const juzIndicator = document.getElementById("juz-indicator");
+    const surahIndicator = document.getElementById("surah-indicator");
+    const surahName = document.getElementById("surah-name");
+    const verseIndicator = document.getElementById("verse-indicator");
+    const embedPanel = document.getElementById("embed-panel");
+    const embedIndicator = document.getElementById("embed-indicator");
+    const embedContainer = document.getElementById("embed-container");
+
+    function renderJuz() {
+      juzGrid.innerHTML = "";
+      for (let j = 1; j <= 30; j++) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "num-btn" + (selectedJuz === j ? " active" : "");
+        btn.textContent = j;
+        btn.addEventListener("click", () => {
+          if (selectedJuz === j) {
+            selectedJuz = null;
+          } else {
+            selectedJuz = j;
+            selectedSurah = JUZ_BOUNDARIES[j - 1][0];
+          }
+          selectedVerse = null;
+          embedPanel.classList.remove("visible");
+          updateUI();
+        });
+        juzGrid.appendChild(btn);
+      }
+      juzIndicator.textContent = selectedJuz ? `${selectedJuz}` : "All (1–30)";
+    }
+
+    function renderSurahs() {
+      surahGrid.innerHTML = "";
+      let startSurah = 1;
+      let endSurah = 114;
+
+      if (selectedJuz) {
+        const [sStart, , sEnd] = JUZ_BOUNDARIES[selectedJuz - 1];
+        startSurah = sStart;
+        endSurah = sEnd;
+      }
+
+      for (let s = startSurah; s <= endSurah; s++) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "num-btn" + (selectedSurah === s ? " active" : "");
+        btn.textContent = s;
+        btn.addEventListener("click", () => {
+          selectedSurah = s;
+          selectedVerse = null;
+          embedPanel.classList.remove("visible");
+          updateUI();
+        });
+        surahGrid.appendChild(btn);
+      }
+      surahIndicator.textContent = `${selectedSurah}`;
+      surahName.textContent = `(${SURAH_NAMES_AR[selectedSurah - 1]})`;
+    }
+
+    function renderVerses() {
+      verseGrid.innerHTML = "";
+      let startVerse = 1;
+      let endVerse = SURAH_VERSES[selectedSurah - 1];
+
+      if (selectedJuz) {
+        const [sStart, vStart, sEnd, vEnd] = JUZ_BOUNDARIES[selectedJuz - 1];
+        if (selectedSurah === sStart) startVerse = vStart;
+        if (selectedSurah === sEnd) endVerse = vEnd;
+      }
+
+      for (let v = startVerse; v <= endVerse; v++) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "num-btn" + (selectedVerse === v ? " active" : "");
+        btn.textContent = v;
+        btn.addEventListener("click", () => {
+          selectedVerse = v;
+          renderVerses();
+          showVerseEmbed(selectedSurah, v);
+        });
+        verseGrid.appendChild(btn);
+      }
+
+      verseIndicator.textContent = `${selectedSurah} : ${startVerse}–${endVerse}`;
+    }
+
+    function showVerseEmbed(surah, verse) {
+      embedPanel.classList.add("visible");
+      embedIndicator.textContent = `${surah} : ${verse}`;
+
+      embedContainer.innerHTML = "";
+      const iframe = document.createElement("iframe");
+      iframe.src = `https://quran.com/embed/v1?verses=${surah}%3A${verse}&translations=131&mushaf=kfgqpc_v2`;
+      iframe.width = "100%";
+      iframe.setAttribute("data-quran-embed", "true");
+      iframe.setAttribute("allow", "clipboard-write");
+      iframe.setAttribute("frameborder", "0");
+
+      embedContainer.appendChild(iframe);
+      embedPanel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    function updateUI() {
+      renderJuz();
+      renderSurahs();
+      renderVerses();
+    }
+
+    updateUI();
+  </script>
+</body>
+
+</html>

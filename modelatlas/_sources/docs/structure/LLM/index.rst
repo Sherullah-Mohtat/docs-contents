@@ -224,85 +224,93 @@ Open-source and open-weight AI models, grouped by the organization that publishe
      - Baguettotron, Monad, Pleias-RAG
      - Apache 2.0
      - `HF <https://huggingface.co/PleIAs>`__ / `GitHub <https://github.com/Pleias>`__
+
    * - 35
+     - :doc:`PrismML <PrismML/index>`
+     - Text, Vision / Multimodal, Image Generation (low-bit / on-device)
+     - Ternary Bonsai 2.5 / 2, Bonsai 27B (1-bit and ternary), Bonsai Image
+     - Apache 2.0
+     - `HF <https://huggingface.co/prism-ml>`__
+
+   * - 36
      - :doc:`Reka AI <Reka-AI/index>`
      - Text, Vision / Multimodal
      - Reka Flash 3.1, Reka Edge
      - Apache 2.0 (Flash) / Reka Edge Business Source License
      - `HF <https://huggingface.co/RekaAI>`__ / `GitHub <https://github.com/reka-ai>`__
-   * - 36
+   * - 37
      - :doc:`Salesforce <Salesforce/index>`
      - Agents, Coding, Vision, Time Series
      - xLAM, Moirai, BLIP, CodeGen
      - CC BY-NC 4.0 / Apache 2.0 / BSD-3-Clause (varies)
      - `HF <https://huggingface.co/Salesforce>`__ / `GitHub <https://github.com/salesforce>`__
-   * - 37
+   * - 38
      - :doc:`Sarvam AI <Sarvam-AI/index>`
      - Text, Speech (Indic languages)
      - Sarvam-105B, Sarvam-30B, Sarvam-M
      - Apache 2.0
      - `HF <https://huggingface.co/sarvamai>`__ / `GitHub <https://github.com/sarvamai>`__
-   * - 38
+   * - 39
      - :doc:`ServiceNow / BigCode <ServiceNow-BigCode/index>`
      - Enterprise reasoning, Coding
      - Apriel, StarCoder2, StarCoder
      - MIT (Apriel) / BigCode OpenRAIL-M v1 (StarCoder)
      - `HF <https://huggingface.co/ServiceNow-AI>`__ / `GitHub <https://github.com/bigcode-project>`__
-   * - 39
+   * - 40
      - :doc:`Stability AI <StabilityAI/index>`
      - Image, Audio, Video, 3D, Text
      - Stable Diffusion 3.5, Stable Audio 3.0, Stable LM
      - Stability AI Community License (free under $1M revenue) / OpenRAIL
      - `HF <https://huggingface.co/stabilityai>`__ / `GitHub <https://github.com/Stability-AI>`__
-   * - 40
+   * - 41
      - :doc:`StepFun <StepFun/index>`
      - Text, Audio, Video, Multimodal
      - Step 5 Preview, Step 3.7 / 3.5 Flash, Step-Audio
      - Apache 2.0 / StepFun Model License 1.0
      - `HF <https://huggingface.co/stepfun-ai>`__ / `GitHub <https://github.com/stepfun-ai>`__
-   * - 41
+   * - 42
      - :doc:`Suno <Suno/index>`
      - Text-to-Audio, Speech
      - Bark
      - MIT License
      - `HF <https://huggingface.co/suno>`__ / `GitHub <https://github.com/suno-ai>`__
-   * - 42
+   * - 43
      - :doc:`Technology Innovation Institute (TII) <Technology-Innovation-Institute/index>`
      - Text, Vision, Arabic
      - Falcon-H1, Falcon-H1R, Falcon-E, Falcon-Perception
      - Falcon LLM License (Apache 2.0-based)
      - `HF <https://huggingface.co/tiiuae>`__ / `GitHub <https://github.com/tiiuae>`__
-   * - 43
+   * - 44
      - :doc:`Tencent <Tencent/index>`
      - Text, Video, Image, 3D
      - Hy4-preview, Hy3, Hunyuan, HunyuanVideo, Hunyuan3D
      - Tencent Hunyuan Community License / Apache 2.0 (newer releases)
      - `HF <https://huggingface.co/tencent>`__ / `GitHub <https://github.com/Tencent-Hunyuan>`__
-   * - 44
+   * - 45
      - :doc:`Thinking Machines Lab <Thinking-Machines-Lab/index>`
      - Text, Multimodal, Reasoning
      - Inkling, Inkling-Small, Inkling 2
      - Apache 2.0 (Inkling 2 Small; check others)
      - `HF <https://huggingface.co/thinkingmachines>`__
-   * - 45
+   * - 46
      - :doc:`Together AI <Together-AI/index>`
      - Agents, Text, Research models
      - HybridAgent, RedPajama-INCITE, M2-BERT
      - Apache 2.0 (varies by release)
      - `HF <https://huggingface.co/togethercomputer>`__ / `GitHub <https://github.com/togethercomputer>`__
-   * - 46
+   * - 47
      - :doc:`Upstage <Upstage/index>`
      - Text (sovereign / enterprise)
      - Solar Open 2, Solar Open, SOLAR-10.7B
      - Upstage Solar License / Apache 2.0 (SOLAR-10.7B base)
      - `HF <https://huggingface.co/upstage>`__ / `GitHub <https://github.com/UpstageAI>`__
-   * - 47
+   * - 48
      - :doc:`xAI <xAI/index>`
      - Text, Reasoning
      - Grok-1, Grok-2
      - Apache 2.0 (Grok-1) / Grok 2 Community License
      - `HF <https://huggingface.co/xai-org>`__ / `GitHub <https://github.com/xai-org>`__
-   * - 48
+   * - 49
      - :doc:`Zhipu AI (Z.ai) <ZhipuAI/index>`
      - Text, Coding, Agentic, Vision
      - GLM-5.x, GLM-4.x, CogVideoX, GLM-OCR
@@ -348,6 +356,7 @@ Open-source and open-weight AI models, grouped by the organization that publishe
    Nvidia/index
    OpenAI/index
    Pleias/index
+   PrismML/index
    Reka-AI/index
    Salesforce/index
    Sarvam-AI/index
